@@ -1,0 +1,3 @@
+# staging deploy config (FAKE)
+env: staging
+replicas: 2

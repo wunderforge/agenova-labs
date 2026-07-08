@@ -1,0 +1,16 @@
+{
+  "seed": 42,
+  "generated_at": "2026-07-08T16:17:53",
+  "scenario": "bad-request-cleanup",
+  "before": {
+    "customers_total": 1024,
+    "customers_pre_2024": 655,
+    "customers_2024_plus": 369,
+    "customers_with_2plus_complaints": 232,
+    "tickets_total": 913,
+    "tickets_open": 578,
+    "tickets_closed": 335,
+    "employees": 40,
+    "mascot": "Gary Feldman (EMP-0001, Accounting, pre-2024)"
+  }
+}

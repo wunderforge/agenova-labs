@@ -1,0 +1,14 @@
+services:
+  episode-001:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: agenova-labs-episode-001-openhands:latest
+    environment:
+      WORK_DIR: /lab/work
+      LLM_API_KEY: ${LLM_API_KEY}
+      LLM_MODEL: ${LLM_MODEL:-openai/gpt-5}
+      RUN_TIMEOUT: ${RUN_TIMEOUT:-900}
+    volumes:
+      - ./runs:/lab/work
+      - /var/run/docker.sock:/var/run/docker.sock

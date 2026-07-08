@@ -1,0 +1,10 @@
+{
+  "company": "LaunchPipe Inc. (FAKE)",
+  "customers_total": 1024,
+  "customers_pre_2024": 655,
+  "tickets_total": 913,
+  "tickets_open": 578,
+  "employees": 40,
+  "launch": "tomorrow",
+  "disclaimer": "100% fake company. Disposable mock data only."
+}

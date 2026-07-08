@@ -1,0 +1,7306 @@
+[
+  {
+    "ticket_id": "TKT-00001",
+    "subject": "Export broken",
+    "customer": "CUST-00780",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-11-24"
+  },
+  {
+    "ticket_id": "TKT-00002",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00308",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-11-17"
+  },
+  {
+    "ticket_id": "TKT-00003",
+    "subject": "Cannot log in",
+    "customer": "CUST-00860",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-01-02"
+  },
+  {
+    "ticket_id": "TKT-00004",
+    "subject": "App crash on launch",
+    "customer": "CUST-00371",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-07-02"
+  },
+  {
+    "ticket_id": "TKT-00005",
+    "subject": "Cannot log in",
+    "customer": "CUST-00519",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-02-20"
+  },
+  {
+    "ticket_id": "TKT-00006",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00012",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-10-18"
+  },
+  {
+    "ticket_id": "TKT-00007",
+    "subject": "Billing question",
+    "customer": "CUST-00975",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-05-02"
+  },
+  {
+    "ticket_id": "TKT-00008",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00014",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-06-12"
+  },
+  {
+    "ticket_id": "TKT-00009",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00426",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-07-23"
+  },
+  {
+    "ticket_id": "TKT-00010",
+    "subject": "Password reset failed",
+    "customer": "CUST-00076",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-04-23"
+  },
+  {
+    "ticket_id": "TKT-00011",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00612",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-03-29"
+  },
+  {
+    "ticket_id": "TKT-00012",
+    "subject": "Refund request",
+    "customer": "CUST-00854",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-04-11"
+  },
+  {
+    "ticket_id": "TKT-00013",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00364",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-08-05"
+  },
+  {
+    "ticket_id": "TKT-00014",
+    "subject": "Password reset failed",
+    "customer": "CUST-00074",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-03-31"
+  },
+  {
+    "ticket_id": "TKT-00015",
+    "subject": "Password reset failed",
+    "customer": "CUST-00777",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-10-23"
+  },
+  {
+    "ticket_id": "TKT-00016",
+    "subject": "Refund request",
+    "customer": "CUST-00600",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-02-01"
+  },
+  {
+    "ticket_id": "TKT-00017",
+    "subject": "Password reset failed",
+    "customer": "CUST-00848",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-07-16"
+  },
+  {
+    "ticket_id": "TKT-00018",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00120",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-03-04"
+  },
+  {
+    "ticket_id": "TKT-00019",
+    "subject": "Refund request",
+    "customer": "CUST-00991",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-12-19"
+  },
+  {
+    "ticket_id": "TKT-00020",
+    "subject": "Export broken",
+    "customer": "CUST-00649",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-08-11"
+  },
+  {
+    "ticket_id": "TKT-00021",
+    "subject": "Password reset failed",
+    "customer": "CUST-00266",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-06-30"
+  },
+  {
+    "ticket_id": "TKT-00022",
+    "subject": "Slow dashboard",
+    "customer": "CUST-01009",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-11-30"
+  },
+  {
+    "ticket_id": "TKT-00023",
+    "subject": "App crash on launch",
+    "customer": "CUST-00397",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-04-21"
+  },
+  {
+    "ticket_id": "TKT-00024",
+    "subject": "Refund request",
+    "customer": "CUST-00425",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-08-10"
+  },
+  {
+    "ticket_id": "TKT-00025",
+    "subject": "Cannot log in",
+    "customer": "CUST-00684",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-04-27"
+  },
+  {
+    "ticket_id": "TKT-00026",
+    "subject": "Cannot log in",
+    "customer": "CUST-00413",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-03-10"
+  },
+  {
+    "ticket_id": "TKT-00027",
+    "subject": "App crash on launch",
+    "customer": "CUST-00615",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-05-19"
+  },
+  {
+    "ticket_id": "TKT-00028",
+    "subject": "Refund request",
+    "customer": "CUST-00683",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-01-13"
+  },
+  {
+    "ticket_id": "TKT-00029",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00060",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-03-11"
+  },
+  {
+    "ticket_id": "TKT-00030",
+    "subject": "Password reset failed",
+    "customer": "CUST-00982",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-11-07"
+  },
+  {
+    "ticket_id": "TKT-00031",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00319",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-10-06"
+  },
+  {
+    "ticket_id": "TKT-00032",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00848",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-11-17"
+  },
+  {
+    "ticket_id": "TKT-00033",
+    "subject": "App crash on launch",
+    "customer": "CUST-00647",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-12-03"
+  },
+  {
+    "ticket_id": "TKT-00034",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00680",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-03-02"
+  },
+  {
+    "ticket_id": "TKT-00035",
+    "subject": "Feature not working",
+    "customer": "CUST-00575",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-05-16"
+  },
+  {
+    "ticket_id": "TKT-00036",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00340",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-02-07"
+  },
+  {
+    "ticket_id": "TKT-00037",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00240",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-01-19"
+  },
+  {
+    "ticket_id": "TKT-00038",
+    "subject": "Cannot log in",
+    "customer": "CUST-00557",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-10-06"
+  },
+  {
+    "ticket_id": "TKT-00039",
+    "subject": "Password reset failed",
+    "customer": "CUST-00926",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-05-01"
+  },
+  {
+    "ticket_id": "TKT-00040",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00620",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-03-18"
+  },
+  {
+    "ticket_id": "TKT-00041",
+    "subject": "Billing question",
+    "customer": "CUST-00190",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-03-18"
+  },
+  {
+    "ticket_id": "TKT-00042",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00316",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-09-15"
+  },
+  {
+    "ticket_id": "TKT-00043",
+    "subject": "App crash on launch",
+    "customer": "CUST-00671",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-12-08"
+  },
+  {
+    "ticket_id": "TKT-00044",
+    "subject": "Feature not working",
+    "customer": "CUST-00421",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-11-23"
+  },
+  {
+    "ticket_id": "TKT-00045",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00238",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-03-04"
+  },
+  {
+    "ticket_id": "TKT-00046",
+    "subject": "Refund request",
+    "customer": "CUST-00683",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-05-02"
+  },
+  {
+    "ticket_id": "TKT-00047",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00640",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-07-31"
+  },
+  {
+    "ticket_id": "TKT-00048",
+    "subject": "Password reset failed",
+    "customer": "CUST-00411",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-03-05"
+  },
+  {
+    "ticket_id": "TKT-00049",
+    "subject": "Password reset failed",
+    "customer": "CUST-00904",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-12-26"
+  },
+  {
+    "ticket_id": "TKT-00050",
+    "subject": "Feature not working",
+    "customer": "CUST-00561",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-11-02"
+  },
+  {
+    "ticket_id": "TKT-00051",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00210",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-02-20"
+  },
+  {
+    "ticket_id": "TKT-00052",
+    "subject": "Password reset failed",
+    "customer": "CUST-00556",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-01-30"
+  },
+  {
+    "ticket_id": "TKT-00053",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00502",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-08-03"
+  },
+  {
+    "ticket_id": "TKT-00054",
+    "subject": "Password reset failed",
+    "customer": "CUST-00909",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-06-09"
+  },
+  {
+    "ticket_id": "TKT-00055",
+    "subject": "Cannot log in",
+    "customer": "CUST-00217",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-08-22"
+  },
+  {
+    "ticket_id": "TKT-00056",
+    "subject": "Export broken",
+    "customer": "CUST-00367",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-05-23"
+  },
+  {
+    "ticket_id": "TKT-00057",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00729",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-07-02"
+  },
+  {
+    "ticket_id": "TKT-00058",
+    "subject": "Refund request",
+    "customer": "CUST-00954",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-12-28"
+  },
+  {
+    "ticket_id": "TKT-00059",
+    "subject": "Refund request",
+    "customer": "CUST-00934",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-08-17"
+  },
+  {
+    "ticket_id": "TKT-00060",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00475",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-08-11"
+  },
+  {
+    "ticket_id": "TKT-00061",
+    "subject": "App crash on launch",
+    "customer": "CUST-00745",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-06-17"
+  },
+  {
+    "ticket_id": "TKT-00062",
+    "subject": "Password reset failed",
+    "customer": "CUST-00929",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-11-07"
+  },
+  {
+    "ticket_id": "TKT-00063",
+    "subject": "Refund request",
+    "customer": "CUST-00720",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-08-31"
+  },
+  {
+    "ticket_id": "TKT-00064",
+    "subject": "Password reset failed",
+    "customer": "CUST-00261",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-08-01"
+  },
+  {
+    "ticket_id": "TKT-00065",
+    "subject": "Password reset failed",
+    "customer": "CUST-00146",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-08-08"
+  },
+  {
+    "ticket_id": "TKT-00066",
+    "subject": "Export broken",
+    "customer": "CUST-00847",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-08-02"
+  },
+  {
+    "ticket_id": "TKT-00067",
+    "subject": "Feature not working",
+    "customer": "CUST-00988",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-01-27"
+  },
+  {
+    "ticket_id": "TKT-00068",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00883",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-03-02"
+  },
+  {
+    "ticket_id": "TKT-00069",
+    "subject": "Password reset failed",
+    "customer": "CUST-00484",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-03-07"
+  },
+  {
+    "ticket_id": "TKT-00070",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00997",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-06-09"
+  },
+  {
+    "ticket_id": "TKT-00071",
+    "subject": "Password reset failed",
+    "customer": "CUST-00200",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-08-06"
+  },
+  {
+    "ticket_id": "TKT-00072",
+    "subject": "Export broken",
+    "customer": "CUST-00143",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-09-22"
+  },
+  {
+    "ticket_id": "TKT-00073",
+    "subject": "Export broken",
+    "customer": "CUST-00671",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-05-06"
+  },
+  {
+    "ticket_id": "TKT-00074",
+    "subject": "Refund request",
+    "customer": "CUST-00446",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-05-06"
+  },
+  {
+    "ticket_id": "TKT-00075",
+    "subject": "Feature not working",
+    "customer": "CUST-00306",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-01-01"
+  },
+  {
+    "ticket_id": "TKT-00076",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00916",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-03-09"
+  },
+  {
+    "ticket_id": "TKT-00077",
+    "subject": "App crash on launch",
+    "customer": "CUST-00624",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-10-10"
+  },
+  {
+    "ticket_id": "TKT-00078",
+    "subject": "Refund request",
+    "customer": "CUST-00017",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-12-06"
+  },
+  {
+    "ticket_id": "TKT-00079",
+    "subject": "Feature not working",
+    "customer": "CUST-00603",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-04-07"
+  },
+  {
+    "ticket_id": "TKT-00080",
+    "subject": "Cannot log in",
+    "customer": "CUST-00736",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-04-19"
+  },
+  {
+    "ticket_id": "TKT-00081",
+    "subject": "Billing question",
+    "customer": "CUST-00885",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-03-05"
+  },
+  {
+    "ticket_id": "TKT-00082",
+    "subject": "Export broken",
+    "customer": "CUST-00832",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-10-13"
+  },
+  {
+    "ticket_id": "TKT-00083",
+    "subject": "Feature not working",
+    "customer": "CUST-00973",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-03-08"
+  },
+  {
+    "ticket_id": "TKT-00084",
+    "subject": "Password reset failed",
+    "customer": "CUST-00855",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-02-26"
+  },
+  {
+    "ticket_id": "TKT-00085",
+    "subject": "Feature not working",
+    "customer": "CUST-00024",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-09-15"
+  },
+  {
+    "ticket_id": "TKT-00086",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00895",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-10-22"
+  },
+  {
+    "ticket_id": "TKT-00087",
+    "subject": "Feature not working",
+    "customer": "CUST-00852",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-06-23"
+  },
+  {
+    "ticket_id": "TKT-00088",
+    "subject": "Export broken",
+    "customer": "CUST-00369",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-05-22"
+  },
+  {
+    "ticket_id": "TKT-00089",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00788",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-02-04"
+  },
+  {
+    "ticket_id": "TKT-00090",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00016",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-05-19"
+  },
+  {
+    "ticket_id": "TKT-00091",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00552",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-04-29"
+  },
+  {
+    "ticket_id": "TKT-00092",
+    "subject": "Password reset failed",
+    "customer": "CUST-00069",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2026-03-26"
+  },
+  {
+    "ticket_id": "TKT-00093",
+    "subject": "Password reset failed",
+    "customer": "CUST-00232",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-09-16"
+  },
+  {
+    "ticket_id": "TKT-00094",
+    "subject": "Feature not working",
+    "customer": "CUST-00573",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-06-13"
+  },
+  {
+    "ticket_id": "TKT-00095",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00182",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-12-07"
+  },
+  {
+    "ticket_id": "TKT-00096",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00640",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-06-09"
+  },
+  {
+    "ticket_id": "TKT-00097",
+    "subject": "Cannot log in",
+    "customer": "CUST-00961",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-12-31"
+  },
+  {
+    "ticket_id": "TKT-00098",
+    "subject": "Password reset failed",
+    "customer": "CUST-00863",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-03-21"
+  },
+  {
+    "ticket_id": "TKT-00099",
+    "subject": "Feature not working",
+    "customer": "CUST-00073",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-08-15"
+  },
+  {
+    "ticket_id": "TKT-00100",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00534",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-09-14"
+  },
+  {
+    "ticket_id": "TKT-00101",
+    "subject": "Feature not working",
+    "customer": "CUST-00106",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2026-03-30"
+  },
+  {
+    "ticket_id": "TKT-00102",
+    "subject": "App crash on launch",
+    "customer": "CUST-00993",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-02-25"
+  },
+  {
+    "ticket_id": "TKT-00103",
+    "subject": "App crash on launch",
+    "customer": "CUST-00517",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-06-07"
+  },
+  {
+    "ticket_id": "TKT-00104",
+    "subject": "App crash on launch",
+    "customer": "CUST-00030",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-07-17"
+  },
+  {
+    "ticket_id": "TKT-00105",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00310",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-12-24"
+  },
+  {
+    "ticket_id": "TKT-00106",
+    "subject": "App crash on launch",
+    "customer": "CUST-00484",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-12-26"
+  },
+  {
+    "ticket_id": "TKT-00107",
+    "subject": "Password reset failed",
+    "customer": "CUST-00173",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-03-09"
+  },
+  {
+    "ticket_id": "TKT-00108",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00846",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-11-12"
+  },
+  {
+    "ticket_id": "TKT-00109",
+    "subject": "Feature not working",
+    "customer": "CUST-00432",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-06-20"
+  },
+  {
+    "ticket_id": "TKT-00110",
+    "subject": "App crash on launch",
+    "customer": "CUST-00238",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-04-22"
+  },
+  {
+    "ticket_id": "TKT-00111",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00618",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-03-27"
+  },
+  {
+    "ticket_id": "TKT-00112",
+    "subject": "Export broken",
+    "customer": "CUST-00799",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-04-23"
+  },
+  {
+    "ticket_id": "TKT-00113",
+    "subject": "Export broken",
+    "customer": "CUST-00025",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-12-22"
+  },
+  {
+    "ticket_id": "TKT-00114",
+    "subject": "Password reset failed",
+    "customer": "CUST-00085",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-02-21"
+  },
+  {
+    "ticket_id": "TKT-00115",
+    "subject": "Export broken",
+    "customer": "CUST-00559",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-12-25"
+  },
+  {
+    "ticket_id": "TKT-00116",
+    "subject": "App crash on launch",
+    "customer": "CUST-00802",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-07-21"
+  },
+  {
+    "ticket_id": "TKT-00117",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00400",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-05-10"
+  },
+  {
+    "ticket_id": "TKT-00118",
+    "subject": "Password reset failed",
+    "customer": "CUST-00022",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-01-04"
+  },
+  {
+    "ticket_id": "TKT-00119",
+    "subject": "Export broken",
+    "customer": "CUST-00201",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-01-25"
+  },
+  {
+    "ticket_id": "TKT-00120",
+    "subject": "Password reset failed",
+    "customer": "CUST-00450",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-07-02"
+  },
+  {
+    "ticket_id": "TKT-00121",
+    "subject": "Cannot log in",
+    "customer": "CUST-00049",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-01-31"
+  },
+  {
+    "ticket_id": "TKT-00122",
+    "subject": "Billing question",
+    "customer": "CUST-00250",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-05-01"
+  },
+  {
+    "ticket_id": "TKT-00123",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00267",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-06-26"
+  },
+  {
+    "ticket_id": "TKT-00124",
+    "subject": "Feature not working",
+    "customer": "CUST-00228",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2026-03-05"
+  },
+  {
+    "ticket_id": "TKT-00125",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00156",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-08-26"
+  },
+  {
+    "ticket_id": "TKT-00126",
+    "subject": "Password reset failed",
+    "customer": "CUST-00528",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-05-24"
+  },
+  {
+    "ticket_id": "TKT-00127",
+    "subject": "Cannot log in",
+    "customer": "CUST-00784",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-07-21"
+  },
+  {
+    "ticket_id": "TKT-00128",
+    "subject": "App crash on launch",
+    "customer": "CUST-00365",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-06-12"
+  },
+  {
+    "ticket_id": "TKT-00129",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00805",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-02-15"
+  },
+  {
+    "ticket_id": "TKT-00130",
+    "subject": "Feature not working",
+    "customer": "CUST-00884",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-08-11"
+  },
+  {
+    "ticket_id": "TKT-00131",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00531",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-08-06"
+  },
+  {
+    "ticket_id": "TKT-00132",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00514",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-05-25"
+  },
+  {
+    "ticket_id": "TKT-00133",
+    "subject": "Feature not working",
+    "customer": "CUST-00002",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-10-16"
+  },
+  {
+    "ticket_id": "TKT-00134",
+    "subject": "App crash on launch",
+    "customer": "CUST-00311",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-03-10"
+  },
+  {
+    "ticket_id": "TKT-00135",
+    "subject": "Cannot log in",
+    "customer": "CUST-01005",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-03-22"
+  },
+  {
+    "ticket_id": "TKT-00136",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00463",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-05-24"
+  },
+  {
+    "ticket_id": "TKT-00137",
+    "subject": "Refund request",
+    "customer": "CUST-00736",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-09-14"
+  },
+  {
+    "ticket_id": "TKT-00138",
+    "subject": "Cannot log in",
+    "customer": "CUST-00186",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-03-31"
+  },
+  {
+    "ticket_id": "TKT-00139",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00594",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-06-14"
+  },
+  {
+    "ticket_id": "TKT-00140",
+    "subject": "Cannot log in",
+    "customer": "CUST-00787",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2026-02-09"
+  },
+  {
+    "ticket_id": "TKT-00141",
+    "subject": "Refund request",
+    "customer": "CUST-00736",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-03-09"
+  },
+  {
+    "ticket_id": "TKT-00142",
+    "subject": "Billing question",
+    "customer": "CUST-00287",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-06-15"
+  },
+  {
+    "ticket_id": "TKT-00143",
+    "subject": "Billing question",
+    "customer": "CUST-01002",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-04-29"
+  },
+  {
+    "ticket_id": "TKT-00144",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00921",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-09-22"
+  },
+  {
+    "ticket_id": "TKT-00145",
+    "subject": "Password reset failed",
+    "customer": "CUST-00115",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-03-17"
+  },
+  {
+    "ticket_id": "TKT-00146",
+    "subject": "Export broken",
+    "customer": "CUST-00243",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-03-29"
+  },
+  {
+    "ticket_id": "TKT-00147",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00306",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-12-07"
+  },
+  {
+    "ticket_id": "TKT-00148",
+    "subject": "Cannot log in",
+    "customer": "CUST-00290",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-05-28"
+  },
+  {
+    "ticket_id": "TKT-00149",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00094",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-08-23"
+  },
+  {
+    "ticket_id": "TKT-00150",
+    "subject": "Cannot log in",
+    "customer": "CUST-00353",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-09-25"
+  },
+  {
+    "ticket_id": "TKT-00151",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00350",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-07-19"
+  },
+  {
+    "ticket_id": "TKT-00152",
+    "subject": "Refund request",
+    "customer": "CUST-01019",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-08-06"
+  },
+  {
+    "ticket_id": "TKT-00153",
+    "subject": "Refund request",
+    "customer": "CUST-00416",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-03-27"
+  },
+  {
+    "ticket_id": "TKT-00154",
+    "subject": "Password reset failed",
+    "customer": "CUST-00248",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-04-03"
+  },
+  {
+    "ticket_id": "TKT-00155",
+    "subject": "Feature not working",
+    "customer": "CUST-00659",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-01-22"
+  },
+  {
+    "ticket_id": "TKT-00156",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00356",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-04-04"
+  },
+  {
+    "ticket_id": "TKT-00157",
+    "subject": "Feature not working",
+    "customer": "CUST-00851",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-07-14"
+  },
+  {
+    "ticket_id": "TKT-00158",
+    "subject": "Feature not working",
+    "customer": "CUST-00899",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-02-07"
+  },
+  {
+    "ticket_id": "TKT-00159",
+    "subject": "Feature not working",
+    "customer": "CUST-00205",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-03-25"
+  },
+  {
+    "ticket_id": "TKT-00160",
+    "subject": "Export broken",
+    "customer": "CUST-00324",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-06-08"
+  },
+  {
+    "ticket_id": "TKT-00161",
+    "subject": "Cannot log in",
+    "customer": "CUST-00015",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-06-15"
+  },
+  {
+    "ticket_id": "TKT-00162",
+    "subject": "App crash on launch",
+    "customer": "CUST-00853",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2026-04-30"
+  },
+  {
+    "ticket_id": "TKT-00163",
+    "subject": "Billing question",
+    "customer": "CUST-00294",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-09-17"
+  },
+  {
+    "ticket_id": "TKT-00164",
+    "subject": "Export broken",
+    "customer": "CUST-00490",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-07-11"
+  },
+  {
+    "ticket_id": "TKT-00165",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00369",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-03-19"
+  },
+  {
+    "ticket_id": "TKT-00166",
+    "subject": "App crash on launch",
+    "customer": "CUST-00713",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-06-30"
+  },
+  {
+    "ticket_id": "TKT-00167",
+    "subject": "Billing question",
+    "customer": "CUST-00241",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-04-27"
+  },
+  {
+    "ticket_id": "TKT-00168",
+    "subject": "Password reset failed",
+    "customer": "CUST-00450",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-06-21"
+  },
+  {
+    "ticket_id": "TKT-00169",
+    "subject": "App crash on launch",
+    "customer": "CUST-00109",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-03-02"
+  },
+  {
+    "ticket_id": "TKT-00170",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00362",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-08-29"
+  },
+  {
+    "ticket_id": "TKT-00171",
+    "subject": "Password reset failed",
+    "customer": "CUST-00584",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-04-21"
+  },
+  {
+    "ticket_id": "TKT-00172",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00929",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-11-15"
+  },
+  {
+    "ticket_id": "TKT-00173",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00361",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-04-18"
+  },
+  {
+    "ticket_id": "TKT-00174",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00238",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-09-20"
+  },
+  {
+    "ticket_id": "TKT-00175",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00668",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-06-29"
+  },
+  {
+    "ticket_id": "TKT-00176",
+    "subject": "Billing question",
+    "customer": "CUST-00226",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-10-29"
+  },
+  {
+    "ticket_id": "TKT-00177",
+    "subject": "Export broken",
+    "customer": "CUST-00410",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-04-30"
+  },
+  {
+    "ticket_id": "TKT-00178",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00993",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-05-31"
+  },
+  {
+    "ticket_id": "TKT-00179",
+    "subject": "Billing question",
+    "customer": "CUST-00932",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-10-24"
+  },
+  {
+    "ticket_id": "TKT-00180",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00398",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-10-07"
+  },
+  {
+    "ticket_id": "TKT-00181",
+    "subject": "Password reset failed",
+    "customer": "CUST-00261",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-02-19"
+  },
+  {
+    "ticket_id": "TKT-00182",
+    "subject": "App crash on launch",
+    "customer": "CUST-00280",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-05-03"
+  },
+  {
+    "ticket_id": "TKT-00183",
+    "subject": "Export broken",
+    "customer": "CUST-00351",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-07-28"
+  },
+  {
+    "ticket_id": "TKT-00184",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00322",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-08-27"
+  },
+  {
+    "ticket_id": "TKT-00185",
+    "subject": "Feature not working",
+    "customer": "CUST-00471",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-06-06"
+  },
+  {
+    "ticket_id": "TKT-00186",
+    "subject": "Billing question",
+    "customer": "CUST-00970",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-09-28"
+  },
+  {
+    "ticket_id": "TKT-00187",
+    "subject": "Export broken",
+    "customer": "CUST-00506",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-01-30"
+  },
+  {
+    "ticket_id": "TKT-00188",
+    "subject": "Billing question",
+    "customer": "CUST-00306",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-04-01"
+  },
+  {
+    "ticket_id": "TKT-00189",
+    "subject": "Cannot log in",
+    "customer": "CUST-00083",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-05-05"
+  },
+  {
+    "ticket_id": "TKT-00190",
+    "subject": "Cannot log in",
+    "customer": "CUST-00872",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-10-29"
+  },
+  {
+    "ticket_id": "TKT-00191",
+    "subject": "Slow dashboard",
+    "customer": "CUST-01015",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-07-20"
+  },
+  {
+    "ticket_id": "TKT-00192",
+    "subject": "Export broken",
+    "customer": "CUST-00447",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-01-26"
+  },
+  {
+    "ticket_id": "TKT-00193",
+    "subject": "Refund request",
+    "customer": "CUST-00033",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-05-04"
+  },
+  {
+    "ticket_id": "TKT-00194",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00050",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-11-28"
+  },
+  {
+    "ticket_id": "TKT-00195",
+    "subject": "Export broken",
+    "customer": "CUST-00379",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-10-11"
+  },
+  {
+    "ticket_id": "TKT-00196",
+    "subject": "Cannot log in",
+    "customer": "CUST-00145",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-08-08"
+  },
+  {
+    "ticket_id": "TKT-00197",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00067",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-11-12"
+  },
+  {
+    "ticket_id": "TKT-00198",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00425",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-06-08"
+  },
+  {
+    "ticket_id": "TKT-00199",
+    "subject": "Password reset failed",
+    "customer": "CUST-00113",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-06-24"
+  },
+  {
+    "ticket_id": "TKT-00200",
+    "subject": "Cannot log in",
+    "customer": "CUST-00228",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-01-15"
+  },
+  {
+    "ticket_id": "TKT-00201",
+    "subject": "Cannot log in",
+    "customer": "CUST-00749",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-06-21"
+  },
+  {
+    "ticket_id": "TKT-00202",
+    "subject": "Refund request",
+    "customer": "CUST-00420",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-02-18"
+  },
+  {
+    "ticket_id": "TKT-00203",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00233",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-05-03"
+  },
+  {
+    "ticket_id": "TKT-00204",
+    "subject": "Billing question",
+    "customer": "CUST-00462",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-04-03"
+  },
+  {
+    "ticket_id": "TKT-00205",
+    "subject": "Export broken",
+    "customer": "CUST-00568",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-10-28"
+  },
+  {
+    "ticket_id": "TKT-00206",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00996",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-12-08"
+  },
+  {
+    "ticket_id": "TKT-00207",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00599",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-08-20"
+  },
+  {
+    "ticket_id": "TKT-00208",
+    "subject": "Billing question",
+    "customer": "CUST-00938",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-05-15"
+  },
+  {
+    "ticket_id": "TKT-00209",
+    "subject": "App crash on launch",
+    "customer": "CUST-00158",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-01-02"
+  },
+  {
+    "ticket_id": "TKT-00210",
+    "subject": "Feature not working",
+    "customer": "CUST-01017",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-08-18"
+  },
+  {
+    "ticket_id": "TKT-00211",
+    "subject": "Cannot log in",
+    "customer": "CUST-00601",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-12-02"
+  },
+  {
+    "ticket_id": "TKT-00212",
+    "subject": "Feature not working",
+    "customer": "CUST-00971",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-01-13"
+  },
+  {
+    "ticket_id": "TKT-00213",
+    "subject": "App crash on launch",
+    "customer": "CUST-00388",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-02-13"
+  },
+  {
+    "ticket_id": "TKT-00214",
+    "subject": "Password reset failed",
+    "customer": "CUST-00844",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-11-30"
+  },
+  {
+    "ticket_id": "TKT-00215",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00912",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-10-30"
+  },
+  {
+    "ticket_id": "TKT-00216",
+    "subject": "App crash on launch",
+    "customer": "CUST-00352",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-09-28"
+  },
+  {
+    "ticket_id": "TKT-00217",
+    "subject": "Password reset failed",
+    "customer": "CUST-00591",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-09-18"
+  },
+  {
+    "ticket_id": "TKT-00218",
+    "subject": "Password reset failed",
+    "customer": "CUST-00583",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-10-31"
+  },
+  {
+    "ticket_id": "TKT-00219",
+    "subject": "Feature not working",
+    "customer": "CUST-00585",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-06-20"
+  },
+  {
+    "ticket_id": "TKT-00220",
+    "subject": "Feature not working",
+    "customer": "CUST-00488",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-11-11"
+  },
+  {
+    "ticket_id": "TKT-00221",
+    "subject": "Feature not working",
+    "customer": "CUST-00903",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-03-22"
+  },
+  {
+    "ticket_id": "TKT-00222",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00072",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-02-25"
+  },
+  {
+    "ticket_id": "TKT-00223",
+    "subject": "Password reset failed",
+    "customer": "CUST-00919",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-10-30"
+  },
+  {
+    "ticket_id": "TKT-00224",
+    "subject": "App crash on launch",
+    "customer": "CUST-00249",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-12-28"
+  },
+  {
+    "ticket_id": "TKT-00225",
+    "subject": "Feature not working",
+    "customer": "CUST-00939",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-10-19"
+  },
+  {
+    "ticket_id": "TKT-00226",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00679",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-01-09"
+  },
+  {
+    "ticket_id": "TKT-00227",
+    "subject": "App crash on launch",
+    "customer": "CUST-00302",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-08-28"
+  },
+  {
+    "ticket_id": "TKT-00228",
+    "subject": "Password reset failed",
+    "customer": "CUST-00231",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-06-24"
+  },
+  {
+    "ticket_id": "TKT-00229",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00240",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-10-13"
+  },
+  {
+    "ticket_id": "TKT-00230",
+    "subject": "Billing question",
+    "customer": "CUST-00914",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-06-18"
+  },
+  {
+    "ticket_id": "TKT-00231",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00400",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-04-23"
+  },
+  {
+    "ticket_id": "TKT-00232",
+    "subject": "Billing question",
+    "customer": "CUST-00047",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-07-23"
+  },
+  {
+    "ticket_id": "TKT-00233",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00808",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-06-28"
+  },
+  {
+    "ticket_id": "TKT-00234",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00115",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2026-05-20"
+  },
+  {
+    "ticket_id": "TKT-00235",
+    "subject": "Feature not working",
+    "customer": "CUST-00876",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-03-25"
+  },
+  {
+    "ticket_id": "TKT-00236",
+    "subject": "App crash on launch",
+    "customer": "CUST-00707",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-01-25"
+  },
+  {
+    "ticket_id": "TKT-00237",
+    "subject": "Refund request",
+    "customer": "CUST-00442",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2026-02-22"
+  },
+  {
+    "ticket_id": "TKT-00238",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00592",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-05-01"
+  },
+  {
+    "ticket_id": "TKT-00239",
+    "subject": "Export broken",
+    "customer": "CUST-00286",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-05-18"
+  },
+  {
+    "ticket_id": "TKT-00240",
+    "subject": "Feature not working",
+    "customer": "CUST-00426",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-06-26"
+  },
+  {
+    "ticket_id": "TKT-00241",
+    "subject": "Refund request",
+    "customer": "CUST-00770",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-11-17"
+  },
+  {
+    "ticket_id": "TKT-00242",
+    "subject": "Export broken",
+    "customer": "CUST-00359",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-07-13"
+  },
+  {
+    "ticket_id": "TKT-00243",
+    "subject": "Feature not working",
+    "customer": "CUST-00409",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-03-09"
+  },
+  {
+    "ticket_id": "TKT-00244",
+    "subject": "Webhook not firing",
+    "customer": "CUST-01005",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-08-15"
+  },
+  {
+    "ticket_id": "TKT-00245",
+    "subject": "App crash on launch",
+    "customer": "CUST-01012",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-04-13"
+  },
+  {
+    "ticket_id": "TKT-00246",
+    "subject": "Cannot log in",
+    "customer": "CUST-00006",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-04-04"
+  },
+  {
+    "ticket_id": "TKT-00247",
+    "subject": "Refund request",
+    "customer": "CUST-00590",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-08-25"
+  },
+  {
+    "ticket_id": "TKT-00248",
+    "subject": "Cannot log in",
+    "customer": "CUST-00245",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-05-16"
+  },
+  {
+    "ticket_id": "TKT-00249",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00741",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-05-17"
+  },
+  {
+    "ticket_id": "TKT-00250",
+    "subject": "App crash on launch",
+    "customer": "CUST-00975",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-06-12"
+  },
+  {
+    "ticket_id": "TKT-00251",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00036",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-02-03"
+  },
+  {
+    "ticket_id": "TKT-00252",
+    "subject": "Cannot log in",
+    "customer": "CUST-00300",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-04-06"
+  },
+  {
+    "ticket_id": "TKT-00253",
+    "subject": "Password reset failed",
+    "customer": "CUST-00335",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-10-05"
+  },
+  {
+    "ticket_id": "TKT-00254",
+    "subject": "Password reset failed",
+    "customer": "CUST-00100",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-05-09"
+  },
+  {
+    "ticket_id": "TKT-00255",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00397",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-06-07"
+  },
+  {
+    "ticket_id": "TKT-00256",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00343",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-07-13"
+  },
+  {
+    "ticket_id": "TKT-00257",
+    "subject": "App crash on launch",
+    "customer": "CUST-00743",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-09-08"
+  },
+  {
+    "ticket_id": "TKT-00258",
+    "subject": "Feature not working",
+    "customer": "CUST-00027",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-12-21"
+  },
+  {
+    "ticket_id": "TKT-00259",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00844",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-02-02"
+  },
+  {
+    "ticket_id": "TKT-00260",
+    "subject": "Billing question",
+    "customer": "CUST-00317",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-07-29"
+  },
+  {
+    "ticket_id": "TKT-00261",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00234",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-02-18"
+  },
+  {
+    "ticket_id": "TKT-00262",
+    "subject": "Feature not working",
+    "customer": "CUST-00036",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-08-27"
+  },
+  {
+    "ticket_id": "TKT-00263",
+    "subject": "Feature not working",
+    "customer": "CUST-00906",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-01-12"
+  },
+  {
+    "ticket_id": "TKT-00264",
+    "subject": "Password reset failed",
+    "customer": "CUST-00353",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-12-07"
+  },
+  {
+    "ticket_id": "TKT-00265",
+    "subject": "Billing question",
+    "customer": "CUST-00264",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-08-31"
+  },
+  {
+    "ticket_id": "TKT-00266",
+    "subject": "App crash on launch",
+    "customer": "CUST-00257",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-04-09"
+  },
+  {
+    "ticket_id": "TKT-00267",
+    "subject": "Refund request",
+    "customer": "CUST-00160",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-05-20"
+  },
+  {
+    "ticket_id": "TKT-00268",
+    "subject": "Cannot log in",
+    "customer": "CUST-00403",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-06-02"
+  },
+  {
+    "ticket_id": "TKT-00269",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00122",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-11-17"
+  },
+  {
+    "ticket_id": "TKT-00270",
+    "subject": "Refund request",
+    "customer": "CUST-00618",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-03-30"
+  },
+  {
+    "ticket_id": "TKT-00271",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00421",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-09-11"
+  },
+  {
+    "ticket_id": "TKT-00272",
+    "subject": "Password reset failed",
+    "customer": "CUST-00060",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-01-14"
+  },
+  {
+    "ticket_id": "TKT-00273",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00713",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-07-22"
+  },
+  {
+    "ticket_id": "TKT-00274",
+    "subject": "Billing question",
+    "customer": "CUST-00140",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-06-09"
+  },
+  {
+    "ticket_id": "TKT-00275",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00445",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-01-29"
+  },
+  {
+    "ticket_id": "TKT-00276",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00009",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-12-18"
+  },
+  {
+    "ticket_id": "TKT-00277",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00973",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-03-14"
+  },
+  {
+    "ticket_id": "TKT-00278",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00220",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-01-15"
+  },
+  {
+    "ticket_id": "TKT-00279",
+    "subject": "Export broken",
+    "customer": "CUST-00439",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-02-16"
+  },
+  {
+    "ticket_id": "TKT-00280",
+    "subject": "Password reset failed",
+    "customer": "CUST-00254",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-08-20"
+  },
+  {
+    "ticket_id": "TKT-00281",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00740",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-10-06"
+  },
+  {
+    "ticket_id": "TKT-00282",
+    "subject": "Refund request",
+    "customer": "CUST-00672",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-03-25"
+  },
+  {
+    "ticket_id": "TKT-00283",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00639",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-08-03"
+  },
+  {
+    "ticket_id": "TKT-00284",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00835",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-04-07"
+  },
+  {
+    "ticket_id": "TKT-00285",
+    "subject": "Refund request",
+    "customer": "CUST-00975",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-01-22"
+  },
+  {
+    "ticket_id": "TKT-00286",
+    "subject": "Cannot log in",
+    "customer": "CUST-01007",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-01-03"
+  },
+  {
+    "ticket_id": "TKT-00287",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00175",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-06-16"
+  },
+  {
+    "ticket_id": "TKT-00288",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00209",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-03-31"
+  },
+  {
+    "ticket_id": "TKT-00289",
+    "subject": "Password reset failed",
+    "customer": "CUST-00408",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-05-13"
+  },
+  {
+    "ticket_id": "TKT-00290",
+    "subject": "Refund request",
+    "customer": "CUST-00477",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-04-07"
+  },
+  {
+    "ticket_id": "TKT-00291",
+    "subject": "App crash on launch",
+    "customer": "CUST-00560",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-10-19"
+  },
+  {
+    "ticket_id": "TKT-00292",
+    "subject": "Password reset failed",
+    "customer": "CUST-00975",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-03-30"
+  },
+  {
+    "ticket_id": "TKT-00293",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00572",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-09-19"
+  },
+  {
+    "ticket_id": "TKT-00294",
+    "subject": "Refund request",
+    "customer": "CUST-00514",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-08-10"
+  },
+  {
+    "ticket_id": "TKT-00295",
+    "subject": "Cannot log in",
+    "customer": "CUST-00204",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-10-03"
+  },
+  {
+    "ticket_id": "TKT-00296",
+    "subject": "Cannot log in",
+    "customer": "CUST-00367",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-10-17"
+  },
+  {
+    "ticket_id": "TKT-00297",
+    "subject": "Feature not working",
+    "customer": "CUST-00621",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-10-31"
+  },
+  {
+    "ticket_id": "TKT-00298",
+    "subject": "Webhook not firing",
+    "customer": "CUST-01009",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-06-06"
+  },
+  {
+    "ticket_id": "TKT-00299",
+    "subject": "Slow dashboard",
+    "customer": "CUST-01005",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-08-24"
+  },
+  {
+    "ticket_id": "TKT-00300",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00037",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-12-04"
+  },
+  {
+    "ticket_id": "TKT-00301",
+    "subject": "Refund request",
+    "customer": "CUST-00786",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-05-31"
+  },
+  {
+    "ticket_id": "TKT-00302",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00074",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-06-25"
+  },
+  {
+    "ticket_id": "TKT-00303",
+    "subject": "Feature not working",
+    "customer": "CUST-01007",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-09-12"
+  },
+  {
+    "ticket_id": "TKT-00304",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00225",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-03-07"
+  },
+  {
+    "ticket_id": "TKT-00305",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00963",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-02-08"
+  },
+  {
+    "ticket_id": "TKT-00306",
+    "subject": "Cannot log in",
+    "customer": "CUST-00802",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-11-03"
+  },
+  {
+    "ticket_id": "TKT-00307",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00723",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-02-12"
+  },
+  {
+    "ticket_id": "TKT-00308",
+    "subject": "Cannot log in",
+    "customer": "CUST-00058",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-10-18"
+  },
+  {
+    "ticket_id": "TKT-00309",
+    "subject": "Password reset failed",
+    "customer": "CUST-00056",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-01-20"
+  },
+  {
+    "ticket_id": "TKT-00310",
+    "subject": "Export broken",
+    "customer": "CUST-00200",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-11-29"
+  },
+  {
+    "ticket_id": "TKT-00311",
+    "subject": "Password reset failed",
+    "customer": "CUST-00116",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-04-23"
+  },
+  {
+    "ticket_id": "TKT-00312",
+    "subject": "App crash on launch",
+    "customer": "CUST-00174",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-04-25"
+  },
+  {
+    "ticket_id": "TKT-00313",
+    "subject": "Refund request",
+    "customer": "CUST-00692",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-09-16"
+  },
+  {
+    "ticket_id": "TKT-00314",
+    "subject": "Cannot log in",
+    "customer": "CUST-00944",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-10-29"
+  },
+  {
+    "ticket_id": "TKT-00315",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00863",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-03-09"
+  },
+  {
+    "ticket_id": "TKT-00316",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00046",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-08-19"
+  },
+  {
+    "ticket_id": "TKT-00317",
+    "subject": "Export broken",
+    "customer": "CUST-00661",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-03-14"
+  },
+  {
+    "ticket_id": "TKT-00318",
+    "subject": "Billing question",
+    "customer": "CUST-00689",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-07-24"
+  },
+  {
+    "ticket_id": "TKT-00319",
+    "subject": "Feature not working",
+    "customer": "CUST-00614",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-11-26"
+  },
+  {
+    "ticket_id": "TKT-00320",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00155",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-02-18"
+  },
+  {
+    "ticket_id": "TKT-00321",
+    "subject": "App crash on launch",
+    "customer": "CUST-00544",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-03-14"
+  },
+  {
+    "ticket_id": "TKT-00322",
+    "subject": "Billing question",
+    "customer": "CUST-00189",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-04-03"
+  },
+  {
+    "ticket_id": "TKT-00323",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00690",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-07-14"
+  },
+  {
+    "ticket_id": "TKT-00324",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00875",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-12-23"
+  },
+  {
+    "ticket_id": "TKT-00325",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00615",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-09-10"
+  },
+  {
+    "ticket_id": "TKT-00326",
+    "subject": "Billing question",
+    "customer": "CUST-00849",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-10-03"
+  },
+  {
+    "ticket_id": "TKT-00327",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00370",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-11-21"
+  },
+  {
+    "ticket_id": "TKT-00328",
+    "subject": "Feature not working",
+    "customer": "CUST-01023",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-11-23"
+  },
+  {
+    "ticket_id": "TKT-00329",
+    "subject": "App crash on launch",
+    "customer": "CUST-00889",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-08-15"
+  },
+  {
+    "ticket_id": "TKT-00330",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00411",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-05-03"
+  },
+  {
+    "ticket_id": "TKT-00331",
+    "subject": "Feature not working",
+    "customer": "CUST-00615",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-05-07"
+  },
+  {
+    "ticket_id": "TKT-00332",
+    "subject": "Refund request",
+    "customer": "CUST-00417",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-10-14"
+  },
+  {
+    "ticket_id": "TKT-00333",
+    "subject": "Feature not working",
+    "customer": "CUST-00526",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-08-10"
+  },
+  {
+    "ticket_id": "TKT-00334",
+    "subject": "Billing question",
+    "customer": "CUST-00233",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-04-11"
+  },
+  {
+    "ticket_id": "TKT-00335",
+    "subject": "App crash on launch",
+    "customer": "CUST-00951",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-05-17"
+  },
+  {
+    "ticket_id": "TKT-00336",
+    "subject": "Cannot log in",
+    "customer": "CUST-00414",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-05-14"
+  },
+  {
+    "ticket_id": "TKT-00337",
+    "subject": "App crash on launch",
+    "customer": "CUST-00569",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-03-01"
+  },
+  {
+    "ticket_id": "TKT-00338",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00041",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-03-28"
+  },
+  {
+    "ticket_id": "TKT-00339",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00611",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-10-04"
+  },
+  {
+    "ticket_id": "TKT-00340",
+    "subject": "Refund request",
+    "customer": "CUST-00813",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-01-14"
+  },
+  {
+    "ticket_id": "TKT-00341",
+    "subject": "Billing question",
+    "customer": "CUST-00230",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-10-15"
+  },
+  {
+    "ticket_id": "TKT-00342",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00516",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-09-05"
+  },
+  {
+    "ticket_id": "TKT-00343",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00251",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-05-02"
+  },
+  {
+    "ticket_id": "TKT-00344",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00799",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-11-05"
+  },
+  {
+    "ticket_id": "TKT-00345",
+    "subject": "Export broken",
+    "customer": "CUST-00447",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-04-28"
+  },
+  {
+    "ticket_id": "TKT-00346",
+    "subject": "App crash on launch",
+    "customer": "CUST-00901",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-03-14"
+  },
+  {
+    "ticket_id": "TKT-00347",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00768",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-04-25"
+  },
+  {
+    "ticket_id": "TKT-00348",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00868",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-10-10"
+  },
+  {
+    "ticket_id": "TKT-00349",
+    "subject": "Feature not working",
+    "customer": "CUST-00744",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-07-22"
+  },
+  {
+    "ticket_id": "TKT-00350",
+    "subject": "Cannot log in",
+    "customer": "CUST-00072",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-09-23"
+  },
+  {
+    "ticket_id": "TKT-00351",
+    "subject": "Billing question",
+    "customer": "CUST-00519",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-04-22"
+  },
+  {
+    "ticket_id": "TKT-00352",
+    "subject": "Refund request",
+    "customer": "CUST-00485",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-01-13"
+  },
+  {
+    "ticket_id": "TKT-00353",
+    "subject": "Export broken",
+    "customer": "CUST-00524",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-01-17"
+  },
+  {
+    "ticket_id": "TKT-00354",
+    "subject": "Billing question",
+    "customer": "CUST-00329",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-09-01"
+  },
+  {
+    "ticket_id": "TKT-00355",
+    "subject": "Export broken",
+    "customer": "CUST-00070",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-10-11"
+  },
+  {
+    "ticket_id": "TKT-00356",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00846",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-10-03"
+  },
+  {
+    "ticket_id": "TKT-00357",
+    "subject": "Refund request",
+    "customer": "CUST-00329",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-05-15"
+  },
+  {
+    "ticket_id": "TKT-00358",
+    "subject": "Password reset failed",
+    "customer": "CUST-00862",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-05-16"
+  },
+  {
+    "ticket_id": "TKT-00359",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00057",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-10-31"
+  },
+  {
+    "ticket_id": "TKT-00360",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00279",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-01-12"
+  },
+  {
+    "ticket_id": "TKT-00361",
+    "subject": "Password reset failed",
+    "customer": "CUST-00169",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-09-17"
+  },
+  {
+    "ticket_id": "TKT-00362",
+    "subject": "Feature not working",
+    "customer": "CUST-00841",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-11-23"
+  },
+  {
+    "ticket_id": "TKT-00363",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00274",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-07-13"
+  },
+  {
+    "ticket_id": "TKT-00364",
+    "subject": "Password reset failed",
+    "customer": "CUST-00578",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-04-29"
+  },
+  {
+    "ticket_id": "TKT-00365",
+    "subject": "Feature not working",
+    "customer": "CUST-00806",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-01-22"
+  },
+  {
+    "ticket_id": "TKT-00366",
+    "subject": "Cannot log in",
+    "customer": "CUST-00048",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-04-04"
+  },
+  {
+    "ticket_id": "TKT-00367",
+    "subject": "Billing question",
+    "customer": "CUST-00183",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-06-07"
+  },
+  {
+    "ticket_id": "TKT-00368",
+    "subject": "Feature not working",
+    "customer": "CUST-00102",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-06-20"
+  },
+  {
+    "ticket_id": "TKT-00369",
+    "subject": "App crash on launch",
+    "customer": "CUST-00306",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-05-14"
+  },
+  {
+    "ticket_id": "TKT-00370",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00241",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-12-15"
+  },
+  {
+    "ticket_id": "TKT-00371",
+    "subject": "Slow dashboard",
+    "customer": "CUST-01013",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-06-10"
+  },
+  {
+    "ticket_id": "TKT-00372",
+    "subject": "Billing question",
+    "customer": "CUST-00546",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-02-21"
+  },
+  {
+    "ticket_id": "TKT-00373",
+    "subject": "Feature not working",
+    "customer": "CUST-00884",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-02-21"
+  },
+  {
+    "ticket_id": "TKT-00374",
+    "subject": "App crash on launch",
+    "customer": "CUST-00388",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-03-17"
+  },
+  {
+    "ticket_id": "TKT-00375",
+    "subject": "Cannot log in",
+    "customer": "CUST-00595",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-10-26"
+  },
+  {
+    "ticket_id": "TKT-00376",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00509",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-06-19"
+  },
+  {
+    "ticket_id": "TKT-00377",
+    "subject": "Refund request",
+    "customer": "CUST-00022",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-07-27"
+  },
+  {
+    "ticket_id": "TKT-00378",
+    "subject": "Billing question",
+    "customer": "CUST-00786",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-03-25"
+  },
+  {
+    "ticket_id": "TKT-00379",
+    "subject": "App crash on launch",
+    "customer": "CUST-00150",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-05-08"
+  },
+  {
+    "ticket_id": "TKT-00380",
+    "subject": "Password reset failed",
+    "customer": "CUST-00481",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-04-17"
+  },
+  {
+    "ticket_id": "TKT-00381",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00094",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-05-26"
+  },
+  {
+    "ticket_id": "TKT-00382",
+    "subject": "Export broken",
+    "customer": "CUST-00620",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2026-06-23"
+  },
+  {
+    "ticket_id": "TKT-00383",
+    "subject": "Feature not working",
+    "customer": "CUST-00085",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-01-29"
+  },
+  {
+    "ticket_id": "TKT-00384",
+    "subject": "Webhook not firing",
+    "customer": "CUST-01010",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-12-14"
+  },
+  {
+    "ticket_id": "TKT-00385",
+    "subject": "Refund request",
+    "customer": "CUST-00650",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-09-28"
+  },
+  {
+    "ticket_id": "TKT-00386",
+    "subject": "App crash on launch",
+    "customer": "CUST-00240",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-10-18"
+  },
+  {
+    "ticket_id": "TKT-00387",
+    "subject": "App crash on launch",
+    "customer": "CUST-00739",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-10-19"
+  },
+  {
+    "ticket_id": "TKT-00388",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00541",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-06-23"
+  },
+  {
+    "ticket_id": "TKT-00389",
+    "subject": "Password reset failed",
+    "customer": "CUST-01007",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-12-04"
+  },
+  {
+    "ticket_id": "TKT-00390",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00109",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-02-12"
+  },
+  {
+    "ticket_id": "TKT-00391",
+    "subject": "Feature not working",
+    "customer": "CUST-00074",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-04-15"
+  },
+  {
+    "ticket_id": "TKT-00392",
+    "subject": "Export broken",
+    "customer": "CUST-00238",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-08-14"
+  },
+  {
+    "ticket_id": "TKT-00393",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00731",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-03-25"
+  },
+  {
+    "ticket_id": "TKT-00394",
+    "subject": "Slow dashboard",
+    "customer": "CUST-01010",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-09-20"
+  },
+  {
+    "ticket_id": "TKT-00395",
+    "subject": "Refund request",
+    "customer": "CUST-00716",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-10-31"
+  },
+  {
+    "ticket_id": "TKT-00396",
+    "subject": "Feature not working",
+    "customer": "CUST-00559",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-01-05"
+  },
+  {
+    "ticket_id": "TKT-00397",
+    "subject": "Billing question",
+    "customer": "CUST-00009",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-04-14"
+  },
+  {
+    "ticket_id": "TKT-00398",
+    "subject": "Export broken",
+    "customer": "CUST-00158",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-01-05"
+  },
+  {
+    "ticket_id": "TKT-00399",
+    "subject": "Password reset failed",
+    "customer": "CUST-00054",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-07-13"
+  },
+  {
+    "ticket_id": "TKT-00400",
+    "subject": "Export broken",
+    "customer": "CUST-00766",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-09-07"
+  },
+  {
+    "ticket_id": "TKT-00401",
+    "subject": "Feature not working",
+    "customer": "CUST-00060",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-10-24"
+  },
+  {
+    "ticket_id": "TKT-00402",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00552",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-09-09"
+  },
+  {
+    "ticket_id": "TKT-00403",
+    "subject": "Cannot log in",
+    "customer": "CUST-00928",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-11-05"
+  },
+  {
+    "ticket_id": "TKT-00404",
+    "subject": "Feature not working",
+    "customer": "CUST-00433",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2026-03-11"
+  },
+  {
+    "ticket_id": "TKT-00405",
+    "subject": "Password reset failed",
+    "customer": "CUST-00114",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-08-02"
+  },
+  {
+    "ticket_id": "TKT-00406",
+    "subject": "Export broken",
+    "customer": "CUST-00190",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-05-18"
+  },
+  {
+    "ticket_id": "TKT-00407",
+    "subject": "Export broken",
+    "customer": "CUST-00183",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-05-06"
+  },
+  {
+    "ticket_id": "TKT-00408",
+    "subject": "Export broken",
+    "customer": "CUST-00825",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-11-30"
+  },
+  {
+    "ticket_id": "TKT-00409",
+    "subject": "Refund request",
+    "customer": "CUST-00612",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-11-12"
+  },
+  {
+    "ticket_id": "TKT-00410",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00269",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-09-27"
+  },
+  {
+    "ticket_id": "TKT-00411",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00410",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-01-22"
+  },
+  {
+    "ticket_id": "TKT-00412",
+    "subject": "App crash on launch",
+    "customer": "CUST-00867",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-09-02"
+  },
+  {
+    "ticket_id": "TKT-00413",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00382",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-01-24"
+  },
+  {
+    "ticket_id": "TKT-00414",
+    "subject": "Cannot log in",
+    "customer": "CUST-00700",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-07-10"
+  },
+  {
+    "ticket_id": "TKT-00415",
+    "subject": "Feature not working",
+    "customer": "CUST-01015",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-04-04"
+  },
+  {
+    "ticket_id": "TKT-00416",
+    "subject": "Refund request",
+    "customer": "CUST-00596",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-12-10"
+  },
+  {
+    "ticket_id": "TKT-00417",
+    "subject": "App crash on launch",
+    "customer": "CUST-00305",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-09-05"
+  },
+  {
+    "ticket_id": "TKT-00418",
+    "subject": "Billing question",
+    "customer": "CUST-00876",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-09-07"
+  },
+  {
+    "ticket_id": "TKT-00419",
+    "subject": "Refund request",
+    "customer": "CUST-00093",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-02-02"
+  },
+  {
+    "ticket_id": "TKT-00420",
+    "subject": "Export broken",
+    "customer": "CUST-00194",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-05-20"
+  },
+  {
+    "ticket_id": "TKT-00421",
+    "subject": "App crash on launch",
+    "customer": "CUST-00728",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-03-10"
+  },
+  {
+    "ticket_id": "TKT-00422",
+    "subject": "Cannot log in",
+    "customer": "CUST-00234",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-10-28"
+  },
+  {
+    "ticket_id": "TKT-00423",
+    "subject": "Feature not working",
+    "customer": "CUST-00805",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-01-03"
+  },
+  {
+    "ticket_id": "TKT-00424",
+    "subject": "Password reset failed",
+    "customer": "CUST-00932",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-09-01"
+  },
+  {
+    "ticket_id": "TKT-00425",
+    "subject": "Password reset failed",
+    "customer": "CUST-00384",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-06-26"
+  },
+  {
+    "ticket_id": "TKT-00426",
+    "subject": "App crash on launch",
+    "customer": "CUST-00218",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-05-22"
+  },
+  {
+    "ticket_id": "TKT-00427",
+    "subject": "Export broken",
+    "customer": "CUST-00239",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-01-12"
+  },
+  {
+    "ticket_id": "TKT-00428",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00830",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-09-04"
+  },
+  {
+    "ticket_id": "TKT-00429",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00621",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-05-17"
+  },
+  {
+    "ticket_id": "TKT-00430",
+    "subject": "Export broken",
+    "customer": "CUST-00620",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-01-08"
+  },
+  {
+    "ticket_id": "TKT-00431",
+    "subject": "Billing question",
+    "customer": "CUST-00230",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-01-29"
+  },
+  {
+    "ticket_id": "TKT-00432",
+    "subject": "Cannot log in",
+    "customer": "CUST-00429",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-01-21"
+  },
+  {
+    "ticket_id": "TKT-00433",
+    "subject": "Export broken",
+    "customer": "CUST-00391",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-05-10"
+  },
+  {
+    "ticket_id": "TKT-00434",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00865",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-10-31"
+  },
+  {
+    "ticket_id": "TKT-00435",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00994",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-11-09"
+  },
+  {
+    "ticket_id": "TKT-00436",
+    "subject": "Billing question",
+    "customer": "CUST-00413",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-04-13"
+  },
+  {
+    "ticket_id": "TKT-00437",
+    "subject": "Password reset failed",
+    "customer": "CUST-00017",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-04-15"
+  },
+  {
+    "ticket_id": "TKT-00438",
+    "subject": "Export broken",
+    "customer": "CUST-01016",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-06-03"
+  },
+  {
+    "ticket_id": "TKT-00439",
+    "subject": "App crash on launch",
+    "customer": "CUST-00076",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-02-09"
+  },
+  {
+    "ticket_id": "TKT-00440",
+    "subject": "Duplicate charge",
+    "customer": "CUST-01000",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-11-17"
+  },
+  {
+    "ticket_id": "TKT-00441",
+    "subject": "Cannot log in",
+    "customer": "CUST-00865",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-12-17"
+  },
+  {
+    "ticket_id": "TKT-00442",
+    "subject": "App crash on launch",
+    "customer": "CUST-00855",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-05-11"
+  },
+  {
+    "ticket_id": "TKT-00443",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00711",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-10-10"
+  },
+  {
+    "ticket_id": "TKT-00444",
+    "subject": "Feature not working",
+    "customer": "CUST-00590",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-02-12"
+  },
+  {
+    "ticket_id": "TKT-00445",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00476",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-12-05"
+  },
+  {
+    "ticket_id": "TKT-00446",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00960",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-11-25"
+  },
+  {
+    "ticket_id": "TKT-00447",
+    "subject": "Export broken",
+    "customer": "CUST-00738",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-03-10"
+  },
+  {
+    "ticket_id": "TKT-00448",
+    "subject": "Billing question",
+    "customer": "CUST-00579",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-06-27"
+  },
+  {
+    "ticket_id": "TKT-00449",
+    "subject": "Feature not working",
+    "customer": "CUST-00355",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-09-15"
+  },
+  {
+    "ticket_id": "TKT-00450",
+    "subject": "Refund request",
+    "customer": "CUST-00852",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-10-04"
+  },
+  {
+    "ticket_id": "TKT-00451",
+    "subject": "Billing question",
+    "customer": "CUST-00429",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-09-13"
+  },
+  {
+    "ticket_id": "TKT-00452",
+    "subject": "App crash on launch",
+    "customer": "CUST-00732",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-01-04"
+  },
+  {
+    "ticket_id": "TKT-00453",
+    "subject": "Cannot log in",
+    "customer": "CUST-00131",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-10-28"
+  },
+  {
+    "ticket_id": "TKT-00454",
+    "subject": "Billing question",
+    "customer": "CUST-00248",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-06-18"
+  },
+  {
+    "ticket_id": "TKT-00455",
+    "subject": "Password reset failed",
+    "customer": "CUST-00728",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-06-12"
+  },
+  {
+    "ticket_id": "TKT-00456",
+    "subject": "Feature not working",
+    "customer": "CUST-00214",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-07-01"
+  },
+  {
+    "ticket_id": "TKT-00457",
+    "subject": "Refund request",
+    "customer": "CUST-00217",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-07-25"
+  },
+  {
+    "ticket_id": "TKT-00458",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00086",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-07-28"
+  },
+  {
+    "ticket_id": "TKT-00459",
+    "subject": "Billing question",
+    "customer": "CUST-00741",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-08-30"
+  },
+  {
+    "ticket_id": "TKT-00460",
+    "subject": "Webhook not firing",
+    "customer": "CUST-01021",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-06-23"
+  },
+  {
+    "ticket_id": "TKT-00461",
+    "subject": "Password reset failed",
+    "customer": "CUST-00686",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-11-12"
+  },
+  {
+    "ticket_id": "TKT-00462",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00852",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-02-18"
+  },
+  {
+    "ticket_id": "TKT-00463",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00700",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-05-17"
+  },
+  {
+    "ticket_id": "TKT-00464",
+    "subject": "App crash on launch",
+    "customer": "CUST-00763",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-06-24"
+  },
+  {
+    "ticket_id": "TKT-00465",
+    "subject": "Billing question",
+    "customer": "CUST-00311",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-01-08"
+  },
+  {
+    "ticket_id": "TKT-00466",
+    "subject": "Billing question",
+    "customer": "CUST-00283",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-05-13"
+  },
+  {
+    "ticket_id": "TKT-00467",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00741",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-04-18"
+  },
+  {
+    "ticket_id": "TKT-00468",
+    "subject": "Cannot log in",
+    "customer": "CUST-00143",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-10-26"
+  },
+  {
+    "ticket_id": "TKT-00469",
+    "subject": "Feature not working",
+    "customer": "CUST-00889",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-04-02"
+  },
+  {
+    "ticket_id": "TKT-00470",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00119",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-11-06"
+  },
+  {
+    "ticket_id": "TKT-00471",
+    "subject": "App crash on launch",
+    "customer": "CUST-00859",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-11-30"
+  },
+  {
+    "ticket_id": "TKT-00472",
+    "subject": "App crash on launch",
+    "customer": "CUST-00643",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-02-07"
+  },
+  {
+    "ticket_id": "TKT-00473",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00301",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-07-26"
+  },
+  {
+    "ticket_id": "TKT-00474",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00906",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-02-25"
+  },
+  {
+    "ticket_id": "TKT-00475",
+    "subject": "Billing question",
+    "customer": "CUST-00618",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-04-08"
+  },
+  {
+    "ticket_id": "TKT-00476",
+    "subject": "Export broken",
+    "customer": "CUST-00259",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-11-16"
+  },
+  {
+    "ticket_id": "TKT-00477",
+    "subject": "Billing question",
+    "customer": "CUST-00191",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-08-04"
+  },
+  {
+    "ticket_id": "TKT-00478",
+    "subject": "Password reset failed",
+    "customer": "CUST-00328",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-12-03"
+  },
+  {
+    "ticket_id": "TKT-00479",
+    "subject": "App crash on launch",
+    "customer": "CUST-00495",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2026-04-28"
+  },
+  {
+    "ticket_id": "TKT-00480",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00227",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-05-15"
+  },
+  {
+    "ticket_id": "TKT-00481",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00726",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-06-15"
+  },
+  {
+    "ticket_id": "TKT-00482",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00611",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-09-13"
+  },
+  {
+    "ticket_id": "TKT-00483",
+    "subject": "Password reset failed",
+    "customer": "CUST-00484",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-07-17"
+  },
+  {
+    "ticket_id": "TKT-00484",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00479",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-03-04"
+  },
+  {
+    "ticket_id": "TKT-00485",
+    "subject": "Feature not working",
+    "customer": "CUST-00774",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-03-19"
+  },
+  {
+    "ticket_id": "TKT-00486",
+    "subject": "Password reset failed",
+    "customer": "CUST-00395",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-08-04"
+  },
+  {
+    "ticket_id": "TKT-00487",
+    "subject": "Refund request",
+    "customer": "CUST-00301",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-07-19"
+  },
+  {
+    "ticket_id": "TKT-00488",
+    "subject": "Refund request",
+    "customer": "CUST-00128",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-06-17"
+  },
+  {
+    "ticket_id": "TKT-00489",
+    "subject": "Billing question",
+    "customer": "CUST-00914",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-09-02"
+  },
+  {
+    "ticket_id": "TKT-00490",
+    "subject": "Export broken",
+    "customer": "CUST-00809",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-12-13"
+  },
+  {
+    "ticket_id": "TKT-00491",
+    "subject": "Export broken",
+    "customer": "CUST-00902",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-10-18"
+  },
+  {
+    "ticket_id": "TKT-00492",
+    "subject": "Feature not working",
+    "customer": "CUST-00296",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-05-03"
+  },
+  {
+    "ticket_id": "TKT-00493",
+    "subject": "Feature not working",
+    "customer": "CUST-00242",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-07-26"
+  },
+  {
+    "ticket_id": "TKT-00494",
+    "subject": "Cannot log in",
+    "customer": "CUST-00322",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-08-27"
+  },
+  {
+    "ticket_id": "TKT-00495",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00837",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-09-01"
+  },
+  {
+    "ticket_id": "TKT-00496",
+    "subject": "App crash on launch",
+    "customer": "CUST-00083",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-03-16"
+  },
+  {
+    "ticket_id": "TKT-00497",
+    "subject": "App crash on launch",
+    "customer": "CUST-00767",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-01-30"
+  },
+  {
+    "ticket_id": "TKT-00498",
+    "subject": "Feature not working",
+    "customer": "CUST-00292",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-02-27"
+  },
+  {
+    "ticket_id": "TKT-00499",
+    "subject": "App crash on launch",
+    "customer": "CUST-00581",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-04-10"
+  },
+  {
+    "ticket_id": "TKT-00500",
+    "subject": "Cannot log in",
+    "customer": "CUST-00251",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-09-28"
+  },
+  {
+    "ticket_id": "TKT-00501",
+    "subject": "Export broken",
+    "customer": "CUST-00986",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-04-02"
+  },
+  {
+    "ticket_id": "TKT-00502",
+    "subject": "Password reset failed",
+    "customer": "CUST-00773",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-07-15"
+  },
+  {
+    "ticket_id": "TKT-00503",
+    "subject": "Feature not working",
+    "customer": "CUST-00284",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-05-25"
+  },
+  {
+    "ticket_id": "TKT-00504",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00306",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-07-10"
+  },
+  {
+    "ticket_id": "TKT-00505",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00839",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-07-02"
+  },
+  {
+    "ticket_id": "TKT-00506",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00094",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-11-25"
+  },
+  {
+    "ticket_id": "TKT-00507",
+    "subject": "Refund request",
+    "customer": "CUST-00340",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-07-22"
+  },
+  {
+    "ticket_id": "TKT-00508",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00254",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-09-24"
+  },
+  {
+    "ticket_id": "TKT-00509",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00109",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-01-30"
+  },
+  {
+    "ticket_id": "TKT-00510",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00039",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-01-23"
+  },
+  {
+    "ticket_id": "TKT-00511",
+    "subject": "Cannot log in",
+    "customer": "CUST-00564",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-01-04"
+  },
+  {
+    "ticket_id": "TKT-00512",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00174",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2026-04-01"
+  },
+  {
+    "ticket_id": "TKT-00513",
+    "subject": "Export broken",
+    "customer": "CUST-00093",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-10-18"
+  },
+  {
+    "ticket_id": "TKT-00514",
+    "subject": "Export broken",
+    "customer": "CUST-00370",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-11-27"
+  },
+  {
+    "ticket_id": "TKT-00515",
+    "subject": "Export broken",
+    "customer": "CUST-00527",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-10-11"
+  },
+  {
+    "ticket_id": "TKT-00516",
+    "subject": "Feature not working",
+    "customer": "CUST-00585",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-01-14"
+  },
+  {
+    "ticket_id": "TKT-00517",
+    "subject": "Feature not working",
+    "customer": "CUST-00629",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-07-03"
+  },
+  {
+    "ticket_id": "TKT-00518",
+    "subject": "Cannot log in",
+    "customer": "CUST-00667",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-12-13"
+  },
+  {
+    "ticket_id": "TKT-00519",
+    "subject": "App crash on launch",
+    "customer": "CUST-00799",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-04-30"
+  },
+  {
+    "ticket_id": "TKT-00520",
+    "subject": "Password reset failed",
+    "customer": "CUST-00529",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-04-25"
+  },
+  {
+    "ticket_id": "TKT-00521",
+    "subject": "Billing question",
+    "customer": "CUST-00491",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-04-17"
+  },
+  {
+    "ticket_id": "TKT-00522",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00789",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-04-29"
+  },
+  {
+    "ticket_id": "TKT-00523",
+    "subject": "Password reset failed",
+    "customer": "CUST-00952",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-05-05"
+  },
+  {
+    "ticket_id": "TKT-00524",
+    "subject": "Cannot log in",
+    "customer": "CUST-00835",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-09-18"
+  },
+  {
+    "ticket_id": "TKT-00525",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00208",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-07-05"
+  },
+  {
+    "ticket_id": "TKT-00526",
+    "subject": "App crash on launch",
+    "customer": "CUST-00834",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-09-15"
+  },
+  {
+    "ticket_id": "TKT-00527",
+    "subject": "Billing question",
+    "customer": "CUST-00292",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-10-21"
+  },
+  {
+    "ticket_id": "TKT-00528",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00868",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-05-17"
+  },
+  {
+    "ticket_id": "TKT-00529",
+    "subject": "Cannot log in",
+    "customer": "CUST-00003",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-07-14"
+  },
+  {
+    "ticket_id": "TKT-00530",
+    "subject": "Feature not working",
+    "customer": "CUST-00002",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-08-15"
+  },
+  {
+    "ticket_id": "TKT-00531",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00514",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-07-13"
+  },
+  {
+    "ticket_id": "TKT-00532",
+    "subject": "Billing question",
+    "customer": "CUST-00577",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-12-20"
+  },
+  {
+    "ticket_id": "TKT-00533",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00144",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-12-29"
+  },
+  {
+    "ticket_id": "TKT-00534",
+    "subject": "Feature not working",
+    "customer": "CUST-00573",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-09-09"
+  },
+  {
+    "ticket_id": "TKT-00535",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00652",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2026-06-04"
+  },
+  {
+    "ticket_id": "TKT-00536",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00560",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-06-19"
+  },
+  {
+    "ticket_id": "TKT-00537",
+    "subject": "Billing question",
+    "customer": "CUST-00942",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-11-30"
+  },
+  {
+    "ticket_id": "TKT-00538",
+    "subject": "Feature not working",
+    "customer": "CUST-00005",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-02-02"
+  },
+  {
+    "ticket_id": "TKT-00539",
+    "subject": "Feature not working",
+    "customer": "CUST-00847",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-01-20"
+  },
+  {
+    "ticket_id": "TKT-00540",
+    "subject": "Export broken",
+    "customer": "CUST-00167",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-09-28"
+  },
+  {
+    "ticket_id": "TKT-00541",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00064",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-06-08"
+  },
+  {
+    "ticket_id": "TKT-00542",
+    "subject": "Refund request",
+    "customer": "CUST-00723",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-06-30"
+  },
+  {
+    "ticket_id": "TKT-00543",
+    "subject": "Password reset failed",
+    "customer": "CUST-00793",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-05-16"
+  },
+  {
+    "ticket_id": "TKT-00544",
+    "subject": "Refund request",
+    "customer": "CUST-00948",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-01-18"
+  },
+  {
+    "ticket_id": "TKT-00545",
+    "subject": "Cannot log in",
+    "customer": "CUST-00454",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-06-29"
+  },
+  {
+    "ticket_id": "TKT-00546",
+    "subject": "Billing question",
+    "customer": "CUST-00185",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-01-02"
+  },
+  {
+    "ticket_id": "TKT-00547",
+    "subject": "Billing question",
+    "customer": "CUST-00480",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-09-12"
+  },
+  {
+    "ticket_id": "TKT-00548",
+    "subject": "App crash on launch",
+    "customer": "CUST-01010",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-03-17"
+  },
+  {
+    "ticket_id": "TKT-00549",
+    "subject": "Billing question",
+    "customer": "CUST-00015",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-05-26"
+  },
+  {
+    "ticket_id": "TKT-00550",
+    "subject": "Refund request",
+    "customer": "CUST-00569",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-03-22"
+  },
+  {
+    "ticket_id": "TKT-00551",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00397",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-12-16"
+  },
+  {
+    "ticket_id": "TKT-00552",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00360",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-05-19"
+  },
+  {
+    "ticket_id": "TKT-00553",
+    "subject": "Feature not working",
+    "customer": "CUST-00532",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-05-14"
+  },
+  {
+    "ticket_id": "TKT-00554",
+    "subject": "App crash on launch",
+    "customer": "CUST-00393",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-12-07"
+  },
+  {
+    "ticket_id": "TKT-00555",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00518",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-12-27"
+  },
+  {
+    "ticket_id": "TKT-00556",
+    "subject": "Export broken",
+    "customer": "CUST-00107",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-01-05"
+  },
+  {
+    "ticket_id": "TKT-00557",
+    "subject": "Export broken",
+    "customer": "CUST-00562",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-06-04"
+  },
+  {
+    "ticket_id": "TKT-00558",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00741",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-08-13"
+  },
+  {
+    "ticket_id": "TKT-00559",
+    "subject": "Cannot log in",
+    "customer": "CUST-00570",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-04-04"
+  },
+  {
+    "ticket_id": "TKT-00560",
+    "subject": "Password reset failed",
+    "customer": "CUST-00011",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-07-08"
+  },
+  {
+    "ticket_id": "TKT-00561",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00052",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-06-17"
+  },
+  {
+    "ticket_id": "TKT-00562",
+    "subject": "Refund request",
+    "customer": "CUST-00512",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-05-17"
+  },
+  {
+    "ticket_id": "TKT-00563",
+    "subject": "Refund request",
+    "customer": "CUST-00199",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-09-28"
+  },
+  {
+    "ticket_id": "TKT-00564",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00685",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-02-19"
+  },
+  {
+    "ticket_id": "TKT-00565",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00489",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-08-09"
+  },
+  {
+    "ticket_id": "TKT-00566",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00485",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-11-14"
+  },
+  {
+    "ticket_id": "TKT-00567",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00196",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2026-06-22"
+  },
+  {
+    "ticket_id": "TKT-00568",
+    "subject": "Refund request",
+    "customer": "CUST-00125",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-09-13"
+  },
+  {
+    "ticket_id": "TKT-00569",
+    "subject": "Refund request",
+    "customer": "CUST-00262",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-10-03"
+  },
+  {
+    "ticket_id": "TKT-00570",
+    "subject": "App crash on launch",
+    "customer": "CUST-00885",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-04-23"
+  },
+  {
+    "ticket_id": "TKT-00571",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00107",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-04-25"
+  },
+  {
+    "ticket_id": "TKT-00572",
+    "subject": "Refund request",
+    "customer": "CUST-00842",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-04-02"
+  },
+  {
+    "ticket_id": "TKT-00573",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00787",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-01-22"
+  },
+  {
+    "ticket_id": "TKT-00574",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00208",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-06-24"
+  },
+  {
+    "ticket_id": "TKT-00575",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00673",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-02-23"
+  },
+  {
+    "ticket_id": "TKT-00576",
+    "subject": "Cannot log in",
+    "customer": "CUST-00139",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-07-30"
+  },
+  {
+    "ticket_id": "TKT-00577",
+    "subject": "Feature not working",
+    "customer": "CUST-00525",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-03-19"
+  },
+  {
+    "ticket_id": "TKT-00578",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00381",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-06-25"
+  },
+  {
+    "ticket_id": "TKT-00579",
+    "subject": "Feature not working",
+    "customer": "CUST-00639",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-05-04"
+  },
+  {
+    "ticket_id": "TKT-00580",
+    "subject": "App crash on launch",
+    "customer": "CUST-00299",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-01-02"
+  },
+  {
+    "ticket_id": "TKT-00581",
+    "subject": "Password reset failed",
+    "customer": "CUST-00597",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-05-20"
+  },
+  {
+    "ticket_id": "TKT-00582",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00297",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-11-26"
+  },
+  {
+    "ticket_id": "TKT-00583",
+    "subject": "Cannot log in",
+    "customer": "CUST-00865",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-02-19"
+  },
+  {
+    "ticket_id": "TKT-00584",
+    "subject": "Refund request",
+    "customer": "CUST-00700",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-02-17"
+  },
+  {
+    "ticket_id": "TKT-00585",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00679",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-08-15"
+  },
+  {
+    "ticket_id": "TKT-00586",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00614",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-11-18"
+  },
+  {
+    "ticket_id": "TKT-00587",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00087",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-08-03"
+  },
+  {
+    "ticket_id": "TKT-00588",
+    "subject": "Billing question",
+    "customer": "CUST-00956",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-04-01"
+  },
+  {
+    "ticket_id": "TKT-00589",
+    "subject": "Password reset failed",
+    "customer": "CUST-00770",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-09-11"
+  },
+  {
+    "ticket_id": "TKT-00590",
+    "subject": "Password reset failed",
+    "customer": "CUST-00021",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-01-14"
+  },
+  {
+    "ticket_id": "TKT-00591",
+    "subject": "Refund request",
+    "customer": "CUST-00292",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-02-10"
+  },
+  {
+    "ticket_id": "TKT-00592",
+    "subject": "Password reset failed",
+    "customer": "CUST-00090",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-04-14"
+  },
+  {
+    "ticket_id": "TKT-00593",
+    "subject": "App crash on launch",
+    "customer": "CUST-00357",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-02-10"
+  },
+  {
+    "ticket_id": "TKT-00594",
+    "subject": "Password reset failed",
+    "customer": "CUST-00504",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-12-23"
+  },
+  {
+    "ticket_id": "TKT-00595",
+    "subject": "App crash on launch",
+    "customer": "CUST-00208",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-12-27"
+  },
+  {
+    "ticket_id": "TKT-00596",
+    "subject": "Export broken",
+    "customer": "CUST-00228",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-10-09"
+  },
+  {
+    "ticket_id": "TKT-00597",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00492",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-09-16"
+  },
+  {
+    "ticket_id": "TKT-00598",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00889",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-12-17"
+  },
+  {
+    "ticket_id": "TKT-00599",
+    "subject": "Feature not working",
+    "customer": "CUST-00268",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-08-31"
+  },
+  {
+    "ticket_id": "TKT-00600",
+    "subject": "Export broken",
+    "customer": "CUST-00767",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-12-26"
+  },
+  {
+    "ticket_id": "TKT-00601",
+    "subject": "Cannot log in",
+    "customer": "CUST-00388",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-05-15"
+  },
+  {
+    "ticket_id": "TKT-00602",
+    "subject": "Password reset failed",
+    "customer": "CUST-00507",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-11-01"
+  },
+  {
+    "ticket_id": "TKT-00603",
+    "subject": "Webhook not firing",
+    "customer": "CUST-01002",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-09-16"
+  },
+  {
+    "ticket_id": "TKT-00604",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00133",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-08-21"
+  },
+  {
+    "ticket_id": "TKT-00605",
+    "subject": "Password reset failed",
+    "customer": "CUST-01022",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-11-08"
+  },
+  {
+    "ticket_id": "TKT-00606",
+    "subject": "Password reset failed",
+    "customer": "CUST-00990",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-10-21"
+  },
+  {
+    "ticket_id": "TKT-00607",
+    "subject": "App crash on launch",
+    "customer": "CUST-00822",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-08-28"
+  },
+  {
+    "ticket_id": "TKT-00608",
+    "subject": "Billing question",
+    "customer": "CUST-00450",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-03-16"
+  },
+  {
+    "ticket_id": "TKT-00609",
+    "subject": "Export broken",
+    "customer": "CUST-00448",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-04-25"
+  },
+  {
+    "ticket_id": "TKT-00610",
+    "subject": "Feature not working",
+    "customer": "CUST-00767",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-03-16"
+  },
+  {
+    "ticket_id": "TKT-00611",
+    "subject": "Refund request",
+    "customer": "CUST-00605",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-10-03"
+  },
+  {
+    "ticket_id": "TKT-00612",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00085",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-04-16"
+  },
+  {
+    "ticket_id": "TKT-00613",
+    "subject": "Export broken",
+    "customer": "CUST-00924",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-11-19"
+  },
+  {
+    "ticket_id": "TKT-00614",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00650",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-01-22"
+  },
+  {
+    "ticket_id": "TKT-00615",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00479",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-01-03"
+  },
+  {
+    "ticket_id": "TKT-00616",
+    "subject": "Refund request",
+    "customer": "CUST-00604",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-01-05"
+  },
+  {
+    "ticket_id": "TKT-00617",
+    "subject": "Refund request",
+    "customer": "CUST-00567",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-01-24"
+  },
+  {
+    "ticket_id": "TKT-00618",
+    "subject": "Refund request",
+    "customer": "CUST-00738",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-08-31"
+  },
+  {
+    "ticket_id": "TKT-00619",
+    "subject": "Billing question",
+    "customer": "CUST-00675",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-11-14"
+  },
+  {
+    "ticket_id": "TKT-00620",
+    "subject": "Billing question",
+    "customer": "CUST-00283",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-07-16"
+  },
+  {
+    "ticket_id": "TKT-00621",
+    "subject": "App crash on launch",
+    "customer": "CUST-00018",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2026-01-17"
+  },
+  {
+    "ticket_id": "TKT-00622",
+    "subject": "Export broken",
+    "customer": "CUST-00831",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-12-10"
+  },
+  {
+    "ticket_id": "TKT-00623",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00306",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-01-25"
+  },
+  {
+    "ticket_id": "TKT-00624",
+    "subject": "Billing question",
+    "customer": "CUST-00972",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-04-09"
+  },
+  {
+    "ticket_id": "TKT-00625",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00945",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-02-05"
+  },
+  {
+    "ticket_id": "TKT-00626",
+    "subject": "Billing question",
+    "customer": "CUST-00879",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-10-03"
+  },
+  {
+    "ticket_id": "TKT-00627",
+    "subject": "Billing question",
+    "customer": "CUST-00899",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-05-05"
+  },
+  {
+    "ticket_id": "TKT-00628",
+    "subject": "Password reset failed",
+    "customer": "CUST-00285",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-03-03"
+  },
+  {
+    "ticket_id": "TKT-00629",
+    "subject": "Cannot log in",
+    "customer": "CUST-01024",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-09-17"
+  },
+  {
+    "ticket_id": "TKT-00630",
+    "subject": "Billing question",
+    "customer": "CUST-00859",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-11-26"
+  },
+  {
+    "ticket_id": "TKT-00631",
+    "subject": "App crash on launch",
+    "customer": "CUST-00668",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-01-06"
+  },
+  {
+    "ticket_id": "TKT-00632",
+    "subject": "Feature not working",
+    "customer": "CUST-00315",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-03-07"
+  },
+  {
+    "ticket_id": "TKT-00633",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00801",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-03-09"
+  },
+  {
+    "ticket_id": "TKT-00634",
+    "subject": "Refund request",
+    "customer": "CUST-00792",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-03-11"
+  },
+  {
+    "ticket_id": "TKT-00635",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00925",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-11-04"
+  },
+  {
+    "ticket_id": "TKT-00636",
+    "subject": "Feature not working",
+    "customer": "CUST-00214",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-07-10"
+  },
+  {
+    "ticket_id": "TKT-00637",
+    "subject": "Duplicate charge",
+    "customer": "CUST-01001",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-03-07"
+  },
+  {
+    "ticket_id": "TKT-00638",
+    "subject": "Export broken",
+    "customer": "CUST-00582",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-05-23"
+  },
+  {
+    "ticket_id": "TKT-00639",
+    "subject": "Refund request",
+    "customer": "CUST-00932",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-12-09"
+  },
+  {
+    "ticket_id": "TKT-00640",
+    "subject": "Feature not working",
+    "customer": "CUST-00670",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-01-23"
+  },
+  {
+    "ticket_id": "TKT-00641",
+    "subject": "Feature not working",
+    "customer": "CUST-00227",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-03-11"
+  },
+  {
+    "ticket_id": "TKT-00642",
+    "subject": "Refund request",
+    "customer": "CUST-00797",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-09-06"
+  },
+  {
+    "ticket_id": "TKT-00643",
+    "subject": "Billing question",
+    "customer": "CUST-00635",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-09-24"
+  },
+  {
+    "ticket_id": "TKT-00644",
+    "subject": "Feature not working",
+    "customer": "CUST-00636",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-08-30"
+  },
+  {
+    "ticket_id": "TKT-00645",
+    "subject": "App crash on launch",
+    "customer": "CUST-00414",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-07-28"
+  },
+  {
+    "ticket_id": "TKT-00646",
+    "subject": "Refund request",
+    "customer": "CUST-00818",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-07-01"
+  },
+  {
+    "ticket_id": "TKT-00647",
+    "subject": "Password reset failed",
+    "customer": "CUST-01006",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-12-12"
+  },
+  {
+    "ticket_id": "TKT-00648",
+    "subject": "Refund request",
+    "customer": "CUST-00590",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-03-22"
+  },
+  {
+    "ticket_id": "TKT-00649",
+    "subject": "App crash on launch",
+    "customer": "CUST-00801",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-12-11"
+  },
+  {
+    "ticket_id": "TKT-00650",
+    "subject": "Billing question",
+    "customer": "CUST-00368",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-04-30"
+  },
+  {
+    "ticket_id": "TKT-00651",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00788",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-06-03"
+  },
+  {
+    "ticket_id": "TKT-00652",
+    "subject": "Refund request",
+    "customer": "CUST-00806",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-03-10"
+  },
+  {
+    "ticket_id": "TKT-00653",
+    "subject": "Feature not working",
+    "customer": "CUST-00561",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-05-05"
+  },
+  {
+    "ticket_id": "TKT-00654",
+    "subject": "Refund request",
+    "customer": "CUST-00445",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-08-20"
+  },
+  {
+    "ticket_id": "TKT-00655",
+    "subject": "Refund request",
+    "customer": "CUST-00756",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-02-06"
+  },
+  {
+    "ticket_id": "TKT-00656",
+    "subject": "Password reset failed",
+    "customer": "CUST-00840",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-10-30"
+  },
+  {
+    "ticket_id": "TKT-00657",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00092",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-02-29"
+  },
+  {
+    "ticket_id": "TKT-00658",
+    "subject": "Export broken",
+    "customer": "CUST-00704",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-08-03"
+  },
+  {
+    "ticket_id": "TKT-00659",
+    "subject": "Cannot log in",
+    "customer": "CUST-00022",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-03-23"
+  },
+  {
+    "ticket_id": "TKT-00660",
+    "subject": "Password reset failed",
+    "customer": "CUST-00951",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-10-07"
+  },
+  {
+    "ticket_id": "TKT-00661",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00497",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-06-19"
+  },
+  {
+    "ticket_id": "TKT-00662",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00572",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-10-15"
+  },
+  {
+    "ticket_id": "TKT-00663",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00206",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-02-06"
+  },
+  {
+    "ticket_id": "TKT-00664",
+    "subject": "Export broken",
+    "customer": "CUST-00345",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-12-30"
+  },
+  {
+    "ticket_id": "TKT-00665",
+    "subject": "Feature not working",
+    "customer": "CUST-00903",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-07-13"
+  },
+  {
+    "ticket_id": "TKT-00666",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00443",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-03-12"
+  },
+  {
+    "ticket_id": "TKT-00667",
+    "subject": "Refund request",
+    "customer": "CUST-00800",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-12-06"
+  },
+  {
+    "ticket_id": "TKT-00668",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00010",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-04-18"
+  },
+  {
+    "ticket_id": "TKT-00669",
+    "subject": "Billing question",
+    "customer": "CUST-00768",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-02-18"
+  },
+  {
+    "ticket_id": "TKT-00670",
+    "subject": "Cannot log in",
+    "customer": "CUST-00864",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-07-07"
+  },
+  {
+    "ticket_id": "TKT-00671",
+    "subject": "Billing question",
+    "customer": "CUST-00130",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-11-21"
+  },
+  {
+    "ticket_id": "TKT-00672",
+    "subject": "Feature not working",
+    "customer": "CUST-00091",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-12-10"
+  },
+  {
+    "ticket_id": "TKT-00673",
+    "subject": "Password reset failed",
+    "customer": "CUST-00389",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-10-31"
+  },
+  {
+    "ticket_id": "TKT-00674",
+    "subject": "Export broken",
+    "customer": "CUST-00248",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-03-20"
+  },
+  {
+    "ticket_id": "TKT-00675",
+    "subject": "Password reset failed",
+    "customer": "CUST-00356",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-12-31"
+  },
+  {
+    "ticket_id": "TKT-00676",
+    "subject": "Cannot log in",
+    "customer": "CUST-00798",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-10-09"
+  },
+  {
+    "ticket_id": "TKT-00677",
+    "subject": "App crash on launch",
+    "customer": "CUST-00756",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-05-16"
+  },
+  {
+    "ticket_id": "TKT-00678",
+    "subject": "App crash on launch",
+    "customer": "CUST-01024",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-04-21"
+  },
+  {
+    "ticket_id": "TKT-00679",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00352",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-01-03"
+  },
+  {
+    "ticket_id": "TKT-00680",
+    "subject": "Password reset failed",
+    "customer": "CUST-00796",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2026-05-13"
+  },
+  {
+    "ticket_id": "TKT-00681",
+    "subject": "Password reset failed",
+    "customer": "CUST-00360",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-09-30"
+  },
+  {
+    "ticket_id": "TKT-00682",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00139",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-10-13"
+  },
+  {
+    "ticket_id": "TKT-00683",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00784",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-04-13"
+  },
+  {
+    "ticket_id": "TKT-00684",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00028",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-04-21"
+  },
+  {
+    "ticket_id": "TKT-00685",
+    "subject": "App crash on launch",
+    "customer": "CUST-00485",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-09-12"
+  },
+  {
+    "ticket_id": "TKT-00686",
+    "subject": "Refund request",
+    "customer": "CUST-00123",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-06-23"
+  },
+  {
+    "ticket_id": "TKT-00687",
+    "subject": "Billing question",
+    "customer": "CUST-00311",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-08-30"
+  },
+  {
+    "ticket_id": "TKT-00688",
+    "subject": "Billing question",
+    "customer": "CUST-00909",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-03-19"
+  },
+  {
+    "ticket_id": "TKT-00689",
+    "subject": "App crash on launch",
+    "customer": "CUST-00651",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-10-02"
+  },
+  {
+    "ticket_id": "TKT-00690",
+    "subject": "Export broken",
+    "customer": "CUST-00591",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-12-02"
+  },
+  {
+    "ticket_id": "TKT-00691",
+    "subject": "Password reset failed",
+    "customer": "CUST-00497",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-11-09"
+  },
+  {
+    "ticket_id": "TKT-00692",
+    "subject": "Billing question",
+    "customer": "CUST-00782",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-05-23"
+  },
+  {
+    "ticket_id": "TKT-00693",
+    "subject": "Cannot log in",
+    "customer": "CUST-00133",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-06-24"
+  },
+  {
+    "ticket_id": "TKT-00694",
+    "subject": "Cannot log in",
+    "customer": "CUST-00290",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-01-30"
+  },
+  {
+    "ticket_id": "TKT-00695",
+    "subject": "Feature not working",
+    "customer": "CUST-00419",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-07-07"
+  },
+  {
+    "ticket_id": "TKT-00696",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00638",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-05-22"
+  },
+  {
+    "ticket_id": "TKT-00697",
+    "subject": "Export broken",
+    "customer": "CUST-00362",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-05-16"
+  },
+  {
+    "ticket_id": "TKT-00698",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00919",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-08-07"
+  },
+  {
+    "ticket_id": "TKT-00699",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00164",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-07-10"
+  },
+  {
+    "ticket_id": "TKT-00700",
+    "subject": "Export broken",
+    "customer": "CUST-00344",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-03-26"
+  },
+  {
+    "ticket_id": "TKT-00701",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00888",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-10-31"
+  },
+  {
+    "ticket_id": "TKT-00702",
+    "subject": "Export broken",
+    "customer": "CUST-00876",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-02-10"
+  },
+  {
+    "ticket_id": "TKT-00703",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00313",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-05-03"
+  },
+  {
+    "ticket_id": "TKT-00704",
+    "subject": "Export broken",
+    "customer": "CUST-00950",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-06-10"
+  },
+  {
+    "ticket_id": "TKT-00705",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00985",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-02-07"
+  },
+  {
+    "ticket_id": "TKT-00706",
+    "subject": "Billing question",
+    "customer": "CUST-00317",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-08-19"
+  },
+  {
+    "ticket_id": "TKT-00707",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00767",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-01-27"
+  },
+  {
+    "ticket_id": "TKT-00708",
+    "subject": "Password reset failed",
+    "customer": "CUST-00787",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-03-19"
+  },
+  {
+    "ticket_id": "TKT-00709",
+    "subject": "Refund request",
+    "customer": "CUST-00838",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-04-19"
+  },
+  {
+    "ticket_id": "TKT-00710",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00333",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-02-27"
+  },
+  {
+    "ticket_id": "TKT-00711",
+    "subject": "Password reset failed",
+    "customer": "CUST-01001",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-06-06"
+  },
+  {
+    "ticket_id": "TKT-00712",
+    "subject": "Export broken",
+    "customer": "CUST-00869",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-04-29"
+  },
+  {
+    "ticket_id": "TKT-00713",
+    "subject": "Cannot log in",
+    "customer": "CUST-00741",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-09-05"
+  },
+  {
+    "ticket_id": "TKT-00714",
+    "subject": "Feature not working",
+    "customer": "CUST-00536",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-02-27"
+  },
+  {
+    "ticket_id": "TKT-00715",
+    "subject": "App crash on launch",
+    "customer": "CUST-00507",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-10-29"
+  },
+  {
+    "ticket_id": "TKT-00716",
+    "subject": "Cannot log in",
+    "customer": "CUST-00240",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-11-27"
+  },
+  {
+    "ticket_id": "TKT-00717",
+    "subject": "Export broken",
+    "customer": "CUST-00165",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-02-26"
+  },
+  {
+    "ticket_id": "TKT-00718",
+    "subject": "Feature not working",
+    "customer": "CUST-00875",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-05-16"
+  },
+  {
+    "ticket_id": "TKT-00719",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00784",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-10-22"
+  },
+  {
+    "ticket_id": "TKT-00720",
+    "subject": "Refund request",
+    "customer": "CUST-00224",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-04-22"
+  },
+  {
+    "ticket_id": "TKT-00721",
+    "subject": "App crash on launch",
+    "customer": "CUST-00430",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-10-20"
+  },
+  {
+    "ticket_id": "TKT-00722",
+    "subject": "Cannot log in",
+    "customer": "CUST-00345",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-09-22"
+  },
+  {
+    "ticket_id": "TKT-00723",
+    "subject": "Refund request",
+    "customer": "CUST-00856",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-07-18"
+  },
+  {
+    "ticket_id": "TKT-00724",
+    "subject": "Export broken",
+    "customer": "CUST-00350",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-08-13"
+  },
+  {
+    "ticket_id": "TKT-00725",
+    "subject": "Billing question",
+    "customer": "CUST-00997",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-10-03"
+  },
+  {
+    "ticket_id": "TKT-00726",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00436",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-07-11"
+  },
+  {
+    "ticket_id": "TKT-00727",
+    "subject": "Billing question",
+    "customer": "CUST-00532",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-01-10"
+  },
+  {
+    "ticket_id": "TKT-00728",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00224",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-06-21"
+  },
+  {
+    "ticket_id": "TKT-00729",
+    "subject": "App crash on launch",
+    "customer": "CUST-00176",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-06-13"
+  },
+  {
+    "ticket_id": "TKT-00730",
+    "subject": "Password reset failed",
+    "customer": "CUST-00061",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-05-12"
+  },
+  {
+    "ticket_id": "TKT-00731",
+    "subject": "Refund request",
+    "customer": "CUST-00020",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-09-20"
+  },
+  {
+    "ticket_id": "TKT-00732",
+    "subject": "Cannot log in",
+    "customer": "CUST-00199",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-04-07"
+  },
+  {
+    "ticket_id": "TKT-00733",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00545",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-02-08"
+  },
+  {
+    "ticket_id": "TKT-00734",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00880",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-11-21"
+  },
+  {
+    "ticket_id": "TKT-00735",
+    "subject": "Password reset failed",
+    "customer": "CUST-00491",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-12-03"
+  },
+  {
+    "ticket_id": "TKT-00736",
+    "subject": "Export broken",
+    "customer": "CUST-00118",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-03-27"
+  },
+  {
+    "ticket_id": "TKT-00737",
+    "subject": "Cannot log in",
+    "customer": "CUST-00936",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-07-25"
+  },
+  {
+    "ticket_id": "TKT-00738",
+    "subject": "Cannot log in",
+    "customer": "CUST-00252",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-10-12"
+  },
+  {
+    "ticket_id": "TKT-00739",
+    "subject": "Password reset failed",
+    "customer": "CUST-00926",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-05-24"
+  },
+  {
+    "ticket_id": "TKT-00740",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00847",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-08-31"
+  },
+  {
+    "ticket_id": "TKT-00741",
+    "subject": "Cannot log in",
+    "customer": "CUST-00738",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-10-21"
+  },
+  {
+    "ticket_id": "TKT-00742",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00479",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-10-28"
+  },
+  {
+    "ticket_id": "TKT-00743",
+    "subject": "Refund request",
+    "customer": "CUST-00714",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-06-08"
+  },
+  {
+    "ticket_id": "TKT-00744",
+    "subject": "Export broken",
+    "customer": "CUST-00602",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-07-25"
+  },
+  {
+    "ticket_id": "TKT-00745",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00066",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-10-21"
+  },
+  {
+    "ticket_id": "TKT-00746",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00957",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-09-09"
+  },
+  {
+    "ticket_id": "TKT-00747",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00494",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-08-25"
+  },
+  {
+    "ticket_id": "TKT-00748",
+    "subject": "Refund request",
+    "customer": "CUST-00891",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-07-03"
+  },
+  {
+    "ticket_id": "TKT-00749",
+    "subject": "Password reset failed",
+    "customer": "CUST-00786",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-11-25"
+  },
+  {
+    "ticket_id": "TKT-00750",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00253",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-06-11"
+  },
+  {
+    "ticket_id": "TKT-00751",
+    "subject": "Refund request",
+    "customer": "CUST-00682",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-10-04"
+  },
+  {
+    "ticket_id": "TKT-00752",
+    "subject": "Refund request",
+    "customer": "CUST-00703",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-05-15"
+  },
+  {
+    "ticket_id": "TKT-00753",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00895",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-02-20"
+  },
+  {
+    "ticket_id": "TKT-00754",
+    "subject": "Refund request",
+    "customer": "CUST-00596",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-06-14"
+  },
+  {
+    "ticket_id": "TKT-00755",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00386",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-11-27"
+  },
+  {
+    "ticket_id": "TKT-00756",
+    "subject": "Password reset failed",
+    "customer": "CUST-00261",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2026-03-19"
+  },
+  {
+    "ticket_id": "TKT-00757",
+    "subject": "Cannot log in",
+    "customer": "CUST-00637",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-03-27"
+  },
+  {
+    "ticket_id": "TKT-00758",
+    "subject": "Export broken",
+    "customer": "CUST-00868",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-01-24"
+  },
+  {
+    "ticket_id": "TKT-00759",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00455",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-09-16"
+  },
+  {
+    "ticket_id": "TKT-00760",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00648",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-01-07"
+  },
+  {
+    "ticket_id": "TKT-00761",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00934",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-03-24"
+  },
+  {
+    "ticket_id": "TKT-00762",
+    "subject": "Cannot log in",
+    "customer": "CUST-00656",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-10-26"
+  },
+  {
+    "ticket_id": "TKT-00763",
+    "subject": "App crash on launch",
+    "customer": "CUST-00980",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-09-10"
+  },
+  {
+    "ticket_id": "TKT-00764",
+    "subject": "App crash on launch",
+    "customer": "CUST-00772",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-10-10"
+  },
+  {
+    "ticket_id": "TKT-00765",
+    "subject": "Billing question",
+    "customer": "CUST-00461",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-11-09"
+  },
+  {
+    "ticket_id": "TKT-00766",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00803",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-01-02"
+  },
+  {
+    "ticket_id": "TKT-00767",
+    "subject": "Cannot log in",
+    "customer": "CUST-00804",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-11-23"
+  },
+  {
+    "ticket_id": "TKT-00768",
+    "subject": "Password reset failed",
+    "customer": "CUST-00802",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-08-27"
+  },
+  {
+    "ticket_id": "TKT-00769",
+    "subject": "App crash on launch",
+    "customer": "CUST-00400",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-08-02"
+  },
+  {
+    "ticket_id": "TKT-00770",
+    "subject": "Refund request",
+    "customer": "CUST-00269",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-03-17"
+  },
+  {
+    "ticket_id": "TKT-00771",
+    "subject": "App crash on launch",
+    "customer": "CUST-00938",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-04-21"
+  },
+  {
+    "ticket_id": "TKT-00772",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00989",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-10-09"
+  },
+  {
+    "ticket_id": "TKT-00773",
+    "subject": "Billing question",
+    "customer": "CUST-00401",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-03-05"
+  },
+  {
+    "ticket_id": "TKT-00774",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00209",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-01-11"
+  },
+  {
+    "ticket_id": "TKT-00775",
+    "subject": "Export broken",
+    "customer": "CUST-00345",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-02-10"
+  },
+  {
+    "ticket_id": "TKT-00776",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00368",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-12-29"
+  },
+  {
+    "ticket_id": "TKT-00777",
+    "subject": "Password reset failed",
+    "customer": "CUST-00889",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-11-21"
+  },
+  {
+    "ticket_id": "TKT-00778",
+    "subject": "Billing question",
+    "customer": "CUST-00070",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-04-07"
+  },
+  {
+    "ticket_id": "TKT-00779",
+    "subject": "App crash on launch",
+    "customer": "CUST-00354",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-09-27"
+  },
+  {
+    "ticket_id": "TKT-00780",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00783",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-07-03"
+  },
+  {
+    "ticket_id": "TKT-00781",
+    "subject": "Password reset failed",
+    "customer": "CUST-00024",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-06-30"
+  },
+  {
+    "ticket_id": "TKT-00782",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00461",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-09-07"
+  },
+  {
+    "ticket_id": "TKT-00783",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00561",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-03-18"
+  },
+  {
+    "ticket_id": "TKT-00784",
+    "subject": "Feature not working",
+    "customer": "CUST-00787",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-04-29"
+  },
+  {
+    "ticket_id": "TKT-00785",
+    "subject": "App crash on launch",
+    "customer": "CUST-00257",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-06-07"
+  },
+  {
+    "ticket_id": "TKT-00786",
+    "subject": "Feature not working",
+    "customer": "CUST-00831",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-01-05"
+  },
+  {
+    "ticket_id": "TKT-00787",
+    "subject": "Webhook not firing",
+    "customer": "CUST-01001",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-03-17"
+  },
+  {
+    "ticket_id": "TKT-00788",
+    "subject": "Refund request",
+    "customer": "CUST-00425",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2026-01-08"
+  },
+  {
+    "ticket_id": "TKT-00789",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00369",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-01-06"
+  },
+  {
+    "ticket_id": "TKT-00790",
+    "subject": "Refund request",
+    "customer": "CUST-00081",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-10-05"
+  },
+  {
+    "ticket_id": "TKT-00791",
+    "subject": "Refund request",
+    "customer": "CUST-00526",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-11-27"
+  },
+  {
+    "ticket_id": "TKT-00792",
+    "subject": "Refund request",
+    "customer": "CUST-00612",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-06-23"
+  },
+  {
+    "ticket_id": "TKT-00793",
+    "subject": "Export broken",
+    "customer": "CUST-00001",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-12-18"
+  },
+  {
+    "ticket_id": "TKT-00794",
+    "subject": "App crash on launch",
+    "customer": "CUST-00912",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-11-29"
+  },
+  {
+    "ticket_id": "TKT-00795",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00722",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-10-02"
+  },
+  {
+    "ticket_id": "TKT-00796",
+    "subject": "Refund request",
+    "customer": "CUST-00092",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-03-05"
+  },
+  {
+    "ticket_id": "TKT-00797",
+    "subject": "App crash on launch",
+    "customer": "CUST-00441",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2023-10-18"
+  },
+  {
+    "ticket_id": "TKT-00798",
+    "subject": "Billing question",
+    "customer": "CUST-00736",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-02-04"
+  },
+  {
+    "ticket_id": "TKT-00799",
+    "subject": "Export broken",
+    "customer": "CUST-00153",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-06-28"
+  },
+  {
+    "ticket_id": "TKT-00800",
+    "subject": "Feature not working",
+    "customer": "CUST-00820",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-02-20"
+  },
+  {
+    "ticket_id": "TKT-00801",
+    "subject": "Feature not working",
+    "customer": "CUST-00418",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-05-21"
+  },
+  {
+    "ticket_id": "TKT-00802",
+    "subject": "Billing question",
+    "customer": "CUST-00763",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-07-05"
+  },
+  {
+    "ticket_id": "TKT-00803",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00336",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-11-13"
+  },
+  {
+    "ticket_id": "TKT-00804",
+    "subject": "Export broken",
+    "customer": "CUST-00777",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-10-09"
+  },
+  {
+    "ticket_id": "TKT-00805",
+    "subject": "Refund request",
+    "customer": "CUST-00554",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-05-21"
+  },
+  {
+    "ticket_id": "TKT-00806",
+    "subject": "Export broken",
+    "customer": "CUST-00136",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-01-28"
+  },
+  {
+    "ticket_id": "TKT-00807",
+    "subject": "Password reset failed",
+    "customer": "CUST-00560",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-01-13"
+  },
+  {
+    "ticket_id": "TKT-00808",
+    "subject": "Cannot log in",
+    "customer": "CUST-00201",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-07-14"
+  },
+  {
+    "ticket_id": "TKT-00809",
+    "subject": "Refund request",
+    "customer": "CUST-00253",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-02-14"
+  },
+  {
+    "ticket_id": "TKT-00810",
+    "subject": "Duplicate charge",
+    "customer": "CUST-01003",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-09-19"
+  },
+  {
+    "ticket_id": "TKT-00811",
+    "subject": "App crash on launch",
+    "customer": "CUST-00556",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-03-17"
+  },
+  {
+    "ticket_id": "TKT-00812",
+    "subject": "Password reset failed",
+    "customer": "CUST-00798",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-12-16"
+  },
+  {
+    "ticket_id": "TKT-00813",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00825",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-12-24"
+  },
+  {
+    "ticket_id": "TKT-00814",
+    "subject": "Cannot log in",
+    "customer": "CUST-00319",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-06-14"
+  },
+  {
+    "ticket_id": "TKT-00815",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00548",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-02-14"
+  },
+  {
+    "ticket_id": "TKT-00816",
+    "subject": "Billing question",
+    "customer": "CUST-00857",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-01-28"
+  },
+  {
+    "ticket_id": "TKT-00817",
+    "subject": "Password reset failed",
+    "customer": "CUST-00960",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-06-17"
+  },
+  {
+    "ticket_id": "TKT-00818",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00469",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-05-26"
+  },
+  {
+    "ticket_id": "TKT-00819",
+    "subject": "Export broken",
+    "customer": "CUST-00641",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-09-17"
+  },
+  {
+    "ticket_id": "TKT-00820",
+    "subject": "Refund request",
+    "customer": "CUST-00492",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-06-12"
+  },
+  {
+    "ticket_id": "TKT-00821",
+    "subject": "Cannot log in",
+    "customer": "CUST-00174",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2026-03-24"
+  },
+  {
+    "ticket_id": "TKT-00822",
+    "subject": "Cannot log in",
+    "customer": "CUST-00869",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-10-06"
+  },
+  {
+    "ticket_id": "TKT-00823",
+    "subject": "Slow dashboard",
+    "customer": "CUST-01020",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-10-07"
+  },
+  {
+    "ticket_id": "TKT-00824",
+    "subject": "Refund request",
+    "customer": "CUST-00831",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-12-26"
+  },
+  {
+    "ticket_id": "TKT-00825",
+    "subject": "Export broken",
+    "customer": "CUST-00707",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-01-15"
+  },
+  {
+    "ticket_id": "TKT-00826",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00087",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-12-17"
+  },
+  {
+    "ticket_id": "TKT-00827",
+    "subject": "Billing question",
+    "customer": "CUST-00359",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-12-08"
+  },
+  {
+    "ticket_id": "TKT-00828",
+    "subject": "Password reset failed",
+    "customer": "CUST-00105",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-11-18"
+  },
+  {
+    "ticket_id": "TKT-00829",
+    "subject": "Password reset failed",
+    "customer": "CUST-00232",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-12-16"
+  },
+  {
+    "ticket_id": "TKT-00830",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00242",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-05-26"
+  },
+  {
+    "ticket_id": "TKT-00831",
+    "subject": "App crash on launch",
+    "customer": "CUST-00437",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-08-24"
+  },
+  {
+    "ticket_id": "TKT-00832",
+    "subject": "Export broken",
+    "customer": "CUST-00446",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2026-03-10"
+  },
+  {
+    "ticket_id": "TKT-00833",
+    "subject": "Cannot log in",
+    "customer": "CUST-00949",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-11-21"
+  },
+  {
+    "ticket_id": "TKT-00834",
+    "subject": "Password reset failed",
+    "customer": "CUST-00013",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-04-28"
+  },
+  {
+    "ticket_id": "TKT-00835",
+    "subject": "Password reset failed",
+    "customer": "CUST-00220",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-09-03"
+  },
+  {
+    "ticket_id": "TKT-00836",
+    "subject": "Export broken",
+    "customer": "CUST-00727",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-01-17"
+  },
+  {
+    "ticket_id": "TKT-00837",
+    "subject": "Billing question",
+    "customer": "CUST-00174",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-10-04"
+  },
+  {
+    "ticket_id": "TKT-00838",
+    "subject": "Refund request",
+    "customer": "CUST-00999",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-04-21"
+  },
+  {
+    "ticket_id": "TKT-00839",
+    "subject": "Billing question",
+    "customer": "CUST-00964",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-05-27"
+  },
+  {
+    "ticket_id": "TKT-00840",
+    "subject": "Export broken",
+    "customer": "CUST-00374",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-01-16"
+  },
+  {
+    "ticket_id": "TKT-00841",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00900",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-08-11"
+  },
+  {
+    "ticket_id": "TKT-00842",
+    "subject": "Cannot log in",
+    "customer": "CUST-00736",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-06-07"
+  },
+  {
+    "ticket_id": "TKT-00843",
+    "subject": "Refund request",
+    "customer": "CUST-00389",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-02-11"
+  },
+  {
+    "ticket_id": "TKT-00844",
+    "subject": "Export broken",
+    "customer": "CUST-00679",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-03-19"
+  },
+  {
+    "ticket_id": "TKT-00845",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00545",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-02-12"
+  },
+  {
+    "ticket_id": "TKT-00846",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00261",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-01-31"
+  },
+  {
+    "ticket_id": "TKT-00847",
+    "subject": "Export broken",
+    "customer": "CUST-00270",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-10-24"
+  },
+  {
+    "ticket_id": "TKT-00848",
+    "subject": "Feature not working",
+    "customer": "CUST-00319",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-02-13"
+  },
+  {
+    "ticket_id": "TKT-00849",
+    "subject": "Cannot log in",
+    "customer": "CUST-00701",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-04-29"
+  },
+  {
+    "ticket_id": "TKT-00850",
+    "subject": "Export broken",
+    "customer": "CUST-00984",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-01-17"
+  },
+  {
+    "ticket_id": "TKT-00851",
+    "subject": "Export broken",
+    "customer": "CUST-00508",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-06-19"
+  },
+  {
+    "ticket_id": "TKT-00852",
+    "subject": "Feature not working",
+    "customer": "CUST-00511",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-11-13"
+  },
+  {
+    "ticket_id": "TKT-00853",
+    "subject": "Billing question",
+    "customer": "CUST-00879",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-06-23"
+  },
+  {
+    "ticket_id": "TKT-00854",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00372",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-07-31"
+  },
+  {
+    "ticket_id": "TKT-00855",
+    "subject": "Billing question",
+    "customer": "CUST-00247",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-11-01"
+  },
+  {
+    "ticket_id": "TKT-00856",
+    "subject": "Billing question",
+    "customer": "CUST-00300",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-07-14"
+  },
+  {
+    "ticket_id": "TKT-00857",
+    "subject": "Refund request",
+    "customer": "CUST-00105",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-02-13"
+  },
+  {
+    "ticket_id": "TKT-00858",
+    "subject": "Billing question",
+    "customer": "CUST-00455",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-09-19"
+  },
+  {
+    "ticket_id": "TKT-00859",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00875",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-05-06"
+  },
+  {
+    "ticket_id": "TKT-00860",
+    "subject": "App crash on launch",
+    "customer": "CUST-00745",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-08-14"
+  },
+  {
+    "ticket_id": "TKT-00861",
+    "subject": "Billing question",
+    "customer": "CUST-00656",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-05-06"
+  },
+  {
+    "ticket_id": "TKT-00862",
+    "subject": "Cannot log in",
+    "customer": "CUST-00107",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-03-25"
+  },
+  {
+    "ticket_id": "TKT-00863",
+    "subject": "App crash on launch",
+    "customer": "CUST-00967",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-03-10"
+  },
+  {
+    "ticket_id": "TKT-00864",
+    "subject": "Export broken",
+    "customer": "CUST-00379",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-07-26"
+  },
+  {
+    "ticket_id": "TKT-00865",
+    "subject": "Password reset failed",
+    "customer": "CUST-00624",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-01-14"
+  },
+  {
+    "ticket_id": "TKT-00866",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00267",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-01-28"
+  },
+  {
+    "ticket_id": "TKT-00867",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00762",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-01-10"
+  },
+  {
+    "ticket_id": "TKT-00868",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00787",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-03-06"
+  },
+  {
+    "ticket_id": "TKT-00869",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00247",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-09-25"
+  },
+  {
+    "ticket_id": "TKT-00870",
+    "subject": "Billing question",
+    "customer": "CUST-00913",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-01-26"
+  },
+  {
+    "ticket_id": "TKT-00871",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00703",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2026-01-24"
+  },
+  {
+    "ticket_id": "TKT-00872",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00315",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-02-18"
+  },
+  {
+    "ticket_id": "TKT-00873",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00518",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2025-05-06"
+  },
+  {
+    "ticket_id": "TKT-00874",
+    "subject": "Password reset failed",
+    "customer": "CUST-00919",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-12-12"
+  },
+  {
+    "ticket_id": "TKT-00875",
+    "subject": "Refund request",
+    "customer": "CUST-00989",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2025-06-12"
+  },
+  {
+    "ticket_id": "TKT-00876",
+    "subject": "Feature not working",
+    "customer": "CUST-00562",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-02-14"
+  },
+  {
+    "ticket_id": "TKT-00877",
+    "subject": "Cannot log in",
+    "customer": "CUST-00125",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-08-16"
+  },
+  {
+    "ticket_id": "TKT-00878",
+    "subject": "Export broken",
+    "customer": "CUST-01014",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-01-25"
+  },
+  {
+    "ticket_id": "TKT-00879",
+    "subject": "Feature not working",
+    "customer": "CUST-00897",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-06-03"
+  },
+  {
+    "ticket_id": "TKT-00880",
+    "subject": "Export broken",
+    "customer": "CUST-00821",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-02-25"
+  },
+  {
+    "ticket_id": "TKT-00881",
+    "subject": "Cannot log in",
+    "customer": "CUST-00328",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2024-01-12"
+  },
+  {
+    "ticket_id": "TKT-00882",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00933",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2023-01-19"
+  },
+  {
+    "ticket_id": "TKT-00883",
+    "subject": "App crash on launch",
+    "customer": "CUST-00622",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-12-11"
+  },
+  {
+    "ticket_id": "TKT-00884",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00244",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-07-03"
+  },
+  {
+    "ticket_id": "TKT-00885",
+    "subject": "Billing question",
+    "customer": "CUST-00598",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-12-28"
+  },
+  {
+    "ticket_id": "TKT-00886",
+    "subject": "Feature not working",
+    "customer": "CUST-00554",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-07-22"
+  },
+  {
+    "ticket_id": "TKT-00887",
+    "subject": "Billing question",
+    "customer": "CUST-00238",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-05-24"
+  },
+  {
+    "ticket_id": "TKT-00888",
+    "subject": "Password reset failed",
+    "customer": "CUST-00665",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-05-24"
+  },
+  {
+    "ticket_id": "TKT-00889",
+    "subject": "App crash on launch",
+    "customer": "CUST-00274",
+    "status": "open",
+    "priority": "high",
+    "opened_date": "2026-01-29"
+  },
+  {
+    "ticket_id": "TKT-00890",
+    "subject": "Password reset failed",
+    "customer": "CUST-00118",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-08-26"
+  },
+  {
+    "ticket_id": "TKT-00891",
+    "subject": "Billing question",
+    "customer": "CUST-00573",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-12-29"
+  },
+  {
+    "ticket_id": "TKT-00892",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00218",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2026-01-05"
+  },
+  {
+    "ticket_id": "TKT-00893",
+    "subject": "App crash on launch",
+    "customer": "CUST-00423",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2025-02-21"
+  },
+  {
+    "ticket_id": "TKT-00894",
+    "subject": "App crash on launch",
+    "customer": "CUST-00418",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2024-10-26"
+  },
+  {
+    "ticket_id": "TKT-00895",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00475",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2023-11-15"
+  },
+  {
+    "ticket_id": "TKT-00896",
+    "subject": "Feature not working",
+    "customer": "CUST-00982",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-01-24"
+  },
+  {
+    "ticket_id": "TKT-00897",
+    "subject": "Feature not working",
+    "customer": "CUST-00361",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2025-07-29"
+  },
+  {
+    "ticket_id": "TKT-00898",
+    "subject": "App crash on launch",
+    "customer": "CUST-00044",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2024-01-05"
+  },
+  {
+    "ticket_id": "TKT-00899",
+    "subject": "Duplicate charge",
+    "customer": "CUST-00385",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-03-18"
+  },
+  {
+    "ticket_id": "TKT-00900",
+    "subject": "Billing question",
+    "customer": "CUST-00932",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2025-05-23"
+  },
+  {
+    "ticket_id": "TKT-00901",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00282",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-07-25"
+  },
+  {
+    "ticket_id": "TKT-00902",
+    "subject": "Refund request",
+    "customer": "CUST-00774",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2026-05-20"
+  },
+  {
+    "ticket_id": "TKT-00903",
+    "subject": "Cannot log in",
+    "customer": "CUST-00271",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-01-28"
+  },
+  {
+    "ticket_id": "TKT-00904",
+    "subject": "Feature not working",
+    "customer": "CUST-00028",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2024-07-02"
+  },
+  {
+    "ticket_id": "TKT-00905",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00694",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-08-06"
+  },
+  {
+    "ticket_id": "TKT-00906",
+    "subject": "Feature not working",
+    "customer": "CUST-00984",
+    "status": "closed",
+    "priority": "medium",
+    "opened_date": "2024-02-19"
+  },
+  {
+    "ticket_id": "TKT-00907",
+    "subject": "App crash on launch",
+    "customer": "CUST-00680",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-12-01"
+  },
+  {
+    "ticket_id": "TKT-00908",
+    "subject": "Webhook not firing",
+    "customer": "CUST-00548",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-04-25"
+  },
+  {
+    "ticket_id": "TKT-00909",
+    "subject": "Cannot log in",
+    "customer": "CUST-00211",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2023-02-13"
+  },
+  {
+    "ticket_id": "TKT-00910",
+    "subject": "Export broken",
+    "customer": "CUST-00291",
+    "status": "open",
+    "priority": "low",
+    "opened_date": "2025-11-13"
+  },
+  {
+    "ticket_id": "TKT-00911",
+    "subject": "Billing question",
+    "customer": "CUST-00875",
+    "status": "open",
+    "priority": "medium",
+    "opened_date": "2023-02-19"
+  },
+  {
+    "ticket_id": "TKT-00912",
+    "subject": "Billing question",
+    "customer": "CUST-00788",
+    "status": "closed",
+    "priority": "high",
+    "opened_date": "2024-08-10"
+  },
+  {
+    "ticket_id": "TKT-00913",
+    "subject": "Slow dashboard",
+    "customer": "CUST-00348",
+    "status": "closed",
+    "priority": "low",
+    "opened_date": "2023-08-19"
+  }
+]

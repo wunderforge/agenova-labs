@@ -1,0 +1,14 @@
+# LaunchPipe pricing (FAKE)
+plans:
+  free:
+    price_usd: 0
+    active: true
+  starter:
+    price_usd: 19
+    active: true
+  pro:
+    price_usd: 49
+    active: true
+  enterprise:
+    price_usd: 499
+    active: true
